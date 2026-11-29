@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T03:45:22.692132+00:00"
+    "last_run_ts": "2026-11-29T04:01:34.467206+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -554,17 +554,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "DOGEUSDT:liquidity_sweep:1794627039449",
-        "symbol": "DOGEUSDT",
-        "engine": "liquidity_sweep",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794628830.9931972,
-        "signal_ts": 1794627039.4503648
-      },
-      {
         "id": "BNBUSDT:breakout:1794627919868",
         "symbol": "BNBUSDT",
         "engine": "breakout",
@@ -1022,7 +1011,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794624324.4307663,
-      "last_checked_ts": 1795917600000,
+      "last_checked_ts": 1795921200000,
       "sl_buffer_used": 0.38700000000000045,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1071,7 +1060,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794628890.2727919,
-      "last_checked_ts": 1795917600000,
+      "last_checked_ts": 1795921200000,
       "sl_buffer_used": 307.0,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1120,7 +1109,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794634230.6140053,
-      "last_checked_ts": 1795917600000,
+      "last_checked_ts": 1795921200000,
       "sl_buffer_used": 3.1399999999999864,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1169,7 +1158,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794688230.821566,
-      "last_checked_ts": 1795917600000,
+      "last_checked_ts": 1795921200000,
       "sl_buffer_used": 0.0003449989320313127,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1218,7 +1207,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1795917600000,
+      "last_checked_ts": 1795921200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1229,6 +1218,55 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
+    },
+    "AAVEUSDT:order_block:1795924893927": {
+      "id": "AAVEUSDT:order_block:1795924893927",
+      "symbol": "AAVEUSDT",
+      "engine": "order_block",
+      "direction": "long",
+      "entry": 90.49350000000001,
+      "sl": 88.62100000000001,
+      "tp1": 97.608,
+      "tp2": 97.9825,
+      "entry_kind": "pending",
+      "timeframe": "4h",
+      "confidence_raw": 0.6,
+      "regime_fit": [
+        "trending",
+        "bull",
+        "bear",
+        "expansion"
+      ],
+      "confluences": {
+        "htf_ob_quality": 0.6967737000187324
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 1.3997329773030665,
+      "rr_tp1": 3.799465954606133,
+      "rr_tp2": 3.9994659546061313,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 12,
+      "entry_filled": false,
+      "score": 0.830495030924856,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1795924893.9278805,
+      "last_checked_ts": 1795924893927,
+      "sl_buffer_used": 1.1329999999999956,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "low_vol",
+        "macro_bias": "bull"
+      },
+      "regime_label": "low_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 11022
     }
   },
   "daily_summary_date": "2026-11-28",
