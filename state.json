@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T20:15:23.225685+00:00"
+    "last_run_ts": "2026-11-29T20:30:30.058730+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,28 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "LINKUSDT:breakout:1794623429532",
-        "symbol": "LINKUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.6999999999999975,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794688226.3154194,
-        "signal_ts": 1794623431.067324
-      },
-      {
-        "id": "NEARUSDT:liquidity_sweep:1794684633747",
-        "symbol": "NEARUSDT",
-        "engine": "liquidity_sweep",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794688227.5800028,
-        "signal_ts": 1794684633.7481997
-      },
       {
         "id": "SILVER:breakout:1794583831279",
         "symbol": "SILVER",
