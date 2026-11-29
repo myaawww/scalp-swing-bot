@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T05:15:23.288801+00:00"
+    "last_run_ts": "2026-11-29T05:30:29.561913+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "BNBUSDT:breakout:1794627919868",
-        "symbol": "BNBUSDT",
-        "engine": "breakout",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794634227.9695513,
-        "signal_ts": 1794627919.8692434
-      },
       {
         "id": "AAVEUSDT:breakout:1794623429533",
         "symbol": "AAVEUSDT",
