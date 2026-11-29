@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T20:30:30.058730+00:00"
+    "last_run_ts": "2026-11-29T20:45:24.310231+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,39 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "SILVER:breakout:1794583831279",
-        "symbol": "SILVER",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.700000000000016,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794689119.168326,
-        "signal_ts": 1794583831.2799137
-      },
-      {
-        "id": "AVAXUSDT:breakout:1794623429533",
-        "symbol": "AVAXUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.700000000000002,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794689120.1860142,
-        "signal_ts": 1794623430.0444977
-      },
-      {
-        "id": "TAOUSDT:breakout:1794666629339",
-        "symbol": "TAOUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.700000000000005,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794689121.1282132,
-        "signal_ts": 1794666629.3401475
-      },
       {
         "id": "ZECUSDT:breakout:1794689123889",
         "symbol": "ZECUSDT",
