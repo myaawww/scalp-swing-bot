@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T02:15:22.115592+00:00"
+    "last_run_ts": "2026-11-29T02:30:31.165058+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "SOLUSDT:breakout:1794606324498",
-        "symbol": "SOLUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.7000000000000055,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794623426.1500046,
-        "signal_ts": 1794606324.5005891
-      },
       {
         "id": "ETHUSDT:trend_continuation:1794578439599",
         "symbol": "ETHUSDT",
