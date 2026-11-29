@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T08:30:37.481562+00:00"
+    "last_run_ts": "2026-11-29T08:45:24.730883+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "AAVEUSDT:liquidity_sweep:1794644122924",
-        "symbol": "AAVEUSDT",
-        "engine": "liquidity_sweep",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794645917.617756,
-        "signal_ts": 1794644122.9253166
-      },
       {
         "id": "NEARUSDT:liquidity_sweep:1794645920394",
         "symbol": "NEARUSDT",
