@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T21:30:30.309546+00:00"
+    "last_run_ts": "2026-11-29T21:45:23.458503+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "ZECUSDT:breakout:1794689123889",
-        "symbol": "ZECUSDT",
-        "engine": "breakout",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "structural_invalidation_too_tight",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794692719.1800423,
-        "signal_ts": 1794689124.5248182
-      },
       {
         "id": "HYPEUSDT:breakout:1794689123890",
         "symbol": "HYPEUSDT",
