@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-28T23:45:23.045754+00:00"
+    "last_run_ts": "2026-11-29T00:01:38.178994+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1055,7 +1055,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794624324.4307663,
-      "last_checked_ts": 1795903200000,
+      "last_checked_ts": 1795906800000,
       "sl_buffer_used": 0.38700000000000045,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1104,7 +1104,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794628890.2727919,
-      "last_checked_ts": 1795903200000,
+      "last_checked_ts": 1795906800000,
       "sl_buffer_used": 307.0,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1153,7 +1153,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794634230.6140053,
-      "last_checked_ts": 1795903200000,
+      "last_checked_ts": 1795906800000,
       "sl_buffer_used": 3.1399999999999864,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1202,7 +1202,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794688230.821566,
-      "last_checked_ts": 1795903200000,
+      "last_checked_ts": 1795906800000,
       "sl_buffer_used": 0.0003449989320313127,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1251,7 +1251,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1795903200000,
+      "last_checked_ts": 1795906800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1262,55 +1262,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "COPPER:order_block:1795723301724": {
-      "id": "COPPER:order_block:1795723301724",
-      "symbol": "COPPER",
-      "engine": "order_block",
-      "direction": "long",
-      "entry": 5.3414,
-      "sl": 5.2701,
-      "tp1": 5.5158,
-      "tp2": 5.53006,
-      "entry_kind": "pending",
-      "timeframe": "4h",
-      "confidence_raw": 0.6,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear",
-        "expansion"
-      ],
-      "confluences": {
-        "htf_ob_quality": 0.7142570649682806
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.7230014025245417,
-      "rr_tp1": 2.4460028050490834,
-      "rr_tp2": 2.646002805049086,
-      "pending_bars_elapsed": 11,
-      "pending_expiry_bars": 12,
-      "entry_filled": false,
-      "score": 0.7412895479832006,
-      "tier": "A",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "commodity",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1795723301.7248793,
-      "last_checked_ts": 1795881600000,
-      "sl_buffer_used": 0.0354000000000001,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "consolidation",
-        "macro_bias": "bear"
-      },
-      "regime_label": "consolidation",
-      "thin_margin_pass": false,
-      "tg_message_id": 10912
     }
   },
   "daily_summary_date": "2026-11-28",
@@ -1740,7 +1691,7 @@
       "signals": 10,
       "wins": 2,
       "losses": 8,
-      "expired": 0,
+      "expired": 1,
       "sum_r": 1.4000000000000234,
       "gross_profit_r": 9.400000000000023,
       "gross_loss_r": 8.0,
