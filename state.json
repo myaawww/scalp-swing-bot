@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T19:15:25.197042+00:00"
+    "last_run_ts": "2026-11-29T19:30:38.807660+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "DOGEUSDT:breakout:1794665733266",
-        "symbol": "DOGEUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.699999999999998,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794684630.5735207,
-        "signal_ts": 1794665733.2675502
-      },
       {
         "id": "LINKUSDT:breakout:1794623429532",
         "symbol": "LINKUSDT",
