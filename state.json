@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T14:15:23.991268+00:00"
+    "last_run_ts": "2026-11-29T14:30:32.211035+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,28 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "NEARUSDT:liquidity_sweep:1794645920394",
-        "symbol": "NEARUSDT",
-        "engine": "liquidity_sweep",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794665730.0693579,
-        "signal_ts": 1794645920.3959243
-      },
-      {
-        "id": "XRPUSDT:liquidity_sweep:1794645032038",
-        "symbol": "XRPUSDT",
-        "engine": "liquidity_sweep",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "correct_read_poor_rr",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794666626.2970555,
-        "signal_ts": 1794645032.0401976
-      },
       {
         "id": "DOGEUSDT:breakout:1794665733266",
         "symbol": "DOGEUSDT",
