@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-29T10:30:32.346530+00:00"
+    "last_run_ts": "2026-11-29T10:45:27.750050+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1272,6 +1272,55 @@
       "regime_label": "low_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11033
+    },
+    "TAOUSDT:order_block:1795949126897": {
+      "id": "TAOUSDT:order_block:1795949126897",
+      "symbol": "TAOUSDT",
+      "engine": "order_block",
+      "direction": "long",
+      "entry": 171.06,
+      "sl": 167.03,
+      "tp1": 185.97,
+      "tp2": 186.776,
+      "entry_kind": "pending",
+      "timeframe": "4h",
+      "confidence_raw": 0.6,
+      "regime_fit": [
+        "trending",
+        "bull",
+        "bear",
+        "expansion"
+      ],
+      "confluences": {
+        "htf_ob_quality": 0.8235457473213286
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 1.3498759305210908,
+      "rr_tp1": 3.6997518610421816,
+      "rr_tp2": 3.8997518610421844,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 12,
+      "entry_filled": false,
+      "score": 0.8474507974233185,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1795949126.8983157,
+      "last_checked_ts": 1795949126898,
+      "sl_buffer_used": 1.8599999999999852,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "low_vol",
+        "macro_bias": "bull"
+      },
+      "regime_label": "low_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 11036
     }
   },
   "daily_summary_date": "2026-11-29",
