@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-30T00:01:37.456310+00:00"
+    "last_run_ts": "2026-11-30T00:15:23.512209+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -553,17 +553,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "HYPEUSDT:breakout:1794689123890",
-        "symbol": "HYPEUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 2.2000000000000024,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1794701719.0108314,
-        "signal_ts": 1794689123.8917534
-      },
       {
         "id": "AAVEUSDT:momentum:1794688230144",
         "symbol": "AAVEUSDT",
