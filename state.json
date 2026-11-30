@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-11-30T07:45:25.980423+00:00"
+    "last_run_ts": "2026-11-30T08:01:51.105173+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -857,7 +857,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794624324.4307663,
-      "last_checked_ts": 1796018400000,
+      "last_checked_ts": 1796022000000,
       "sl_buffer_used": 0.38700000000000045,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -906,7 +906,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794628890.2727919,
-      "last_checked_ts": 1796018400000,
+      "last_checked_ts": 1796022000000,
       "sl_buffer_used": 307.0,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -955,7 +955,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794634230.6140053,
-      "last_checked_ts": 1796018400000,
+      "last_checked_ts": 1796022000000,
       "sl_buffer_used": 3.1399999999999864,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1004,7 +1004,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794688230.821566,
-      "last_checked_ts": 1796018400000,
+      "last_checked_ts": 1796022000000,
       "sl_buffer_used": 0.0003449989320313127,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1053,7 +1053,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796018400000,
+      "last_checked_ts": 1796022000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1102,7 +1102,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1795924893.9278805,
-      "last_checked_ts": 1795996800000,
+      "last_checked_ts": 1796011200000,
       "sl_buffer_used": 1.1329999999999956,
       "mae": 0.7950000000000017,
       "sfp_purity": 1.0,
@@ -1140,7 +1140,7 @@
       "ev_estimate": 0.6159621802002226,
       "rr_tp1": 2.2319243604004453,
       "rr_tp2": 2.4319243604004477,
-      "pending_bars_elapsed": 4,
+      "pending_bars_elapsed": 5,
       "pending_expiry_bars": 12,
       "entry_filled": false,
       "score": 0.726668568387739,
@@ -1151,7 +1151,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1795942838.0905607,
-      "last_checked_ts": 1795996800000,
+      "last_checked_ts": 1796011200000,
       "sl_buffer_used": 0.00819000000000003,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1189,7 +1189,7 @@
       "ev_estimate": 1.3498759305210908,
       "rr_tp1": 3.6997518610421816,
       "rr_tp2": 3.8997518610421844,
-      "pending_bars_elapsed": 4,
+      "pending_bars_elapsed": 5,
       "pending_expiry_bars": 12,
       "entry_filled": false,
       "score": 0.8474507974233185,
@@ -1200,7 +1200,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1795949126.8983157,
-      "last_checked_ts": 1795996800000,
+      "last_checked_ts": 1796011200000,
       "sl_buffer_used": 1.8599999999999852,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1213,7 +1213,7 @@
       "tg_message_id": 11036
     }
   },
-  "daily_summary_date": "2026-11-29",
+  "daily_summary_date": "2026-11-30",
   "tier1_tradfi": {
     "adaptive_params": {
       "engine_weights": {
