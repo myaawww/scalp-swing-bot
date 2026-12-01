@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-01T07:45:30.575823+00:00"
+    "last_run_ts": "2026-12-01T08:01:41.999379+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -470,11 +470,16 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "AAVEUSDT|low_vol|4h|order_block": {
+        "n": 1,
+        "wins": 1,
+        "sum_r": 3.9994659546061313
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 36,
+        "n": 37,
         "n_since_last_gate": 22,
         "by_key": {
           "global": {
@@ -536,19 +541,19 @@
         "wins": 0
       },
       "calib|order_block|mid": {
-        "n": 1,
-        "wins": 0
+        "n": 2,
+        "wins": 1
       }
     },
     "totals": {
-      "signals": 38,
-      "wins": 14,
+      "signals": 39,
+      "wins": 15,
       "losses": 24,
       "expired": 6,
-      "sum_r": 24.36347798267199,
-      "gross_profit_r": 48.363477982671995,
+      "sum_r": 28.36294393727812,
+      "gross_profit_r": 52.362943937278125,
       "gross_loss_r": 24.0,
-      "sum_hold_minutes": 25857.15680978299
+      "sum_hold_minutes": 28976.28378728629
     }
   },
   "tier2": {
@@ -794,6 +799,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1795759244.3846133,
         "signal_ts": 1795748443.6888373
+      },
+      {
+        "id": "AAVEUSDT:order_block:1795924893927",
+        "symbol": "AAVEUSDT",
+        "engine": "order_block",
+        "result": "win",
+        "realized_r": 3.9994659546061313,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_win_not_causally_attributable",
+        "resolved_ts": 1796112041.5465307,
+        "signal_ts": 1795924893.9278805
       }
     ]
   },
@@ -835,7 +851,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794624324.4307663,
-      "last_checked_ts": 1796104800000,
+      "last_checked_ts": 1796108400000,
       "sl_buffer_used": 0.38700000000000045,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -884,7 +900,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794628890.2727919,
-      "last_checked_ts": 1796104800000,
+      "last_checked_ts": 1796108400000,
       "sl_buffer_used": 307.0,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -933,7 +949,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794634230.6140053,
-      "last_checked_ts": 1796104800000,
+      "last_checked_ts": 1796108400000,
       "sl_buffer_used": 3.1399999999999864,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -982,7 +998,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794688230.821566,
-      "last_checked_ts": 1796104800000,
+      "last_checked_ts": 1796108400000,
       "sl_buffer_used": 0.0003449989320313127,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1031,7 +1047,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796104800000,
+      "last_checked_ts": 1796108400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1042,55 +1058,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "AAVEUSDT:order_block:1795924893927": {
-      "id": "AAVEUSDT:order_block:1795924893927",
-      "symbol": "AAVEUSDT",
-      "engine": "order_block",
-      "direction": "long",
-      "entry": 90.49350000000001,
-      "sl": 88.62100000000001,
-      "tp1": 97.608,
-      "tp2": 97.9825,
-      "entry_kind": "pending",
-      "timeframe": "4h",
-      "confidence_raw": 0.6,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear",
-        "expansion"
-      ],
-      "confluences": {
-        "htf_ob_quality": 0.6967737000187324
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 1.3997329773030665,
-      "rr_tp1": 3.799465954606133,
-      "rr_tp2": 3.9994659546061313,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 12,
-      "entry_filled": true,
-      "score": 0.830495030924856,
-      "tier": "A+",
-      "tp1_hit": true,
-      "tp1_hit_ts": 1796083200000,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1795924893.9278805,
-      "last_checked_ts": 1796083200000,
-      "sl_buffer_used": 1.1329999999999956,
-      "mae": 0.7950000000000017,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11022
     },
     "XRPUSDT:order_block:1795942838089": {
       "id": "XRPUSDT:order_block:1795942838089",
@@ -1118,7 +1085,7 @@
       "ev_estimate": 0.6159621802002226,
       "rr_tp1": 2.2319243604004453,
       "rr_tp2": 2.4319243604004477,
-      "pending_bars_elapsed": 10,
+      "pending_bars_elapsed": 11,
       "pending_expiry_bars": 12,
       "entry_filled": false,
       "score": 0.726668568387739,
@@ -1129,7 +1096,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1795942838.0905607,
-      "last_checked_ts": 1796083200000,
+      "last_checked_ts": 1796097600000,
       "sl_buffer_used": 0.00819000000000003,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1167,7 +1134,7 @@
       "ev_estimate": 1.3498759305210908,
       "rr_tp1": 3.6997518610421816,
       "rr_tp2": 3.8997518610421844,
-      "pending_bars_elapsed": 10,
+      "pending_bars_elapsed": 11,
       "pending_expiry_bars": 12,
       "entry_filled": false,
       "score": 0.8474507974233185,
@@ -1178,7 +1145,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1795949126.8983157,
-      "last_checked_ts": 1796083200000,
+      "last_checked_ts": 1796097600000,
       "sl_buffer_used": 1.8599999999999852,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1191,7 +1158,7 @@
       "tg_message_id": 11036
     }
   },
-  "daily_summary_date": "2026-11-30",
+  "daily_summary_date": "2026-12-01",
   "tier1_tradfi": {
     "adaptive_params": {
       "engine_weights": {
