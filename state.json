@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-01T10:15:34.507606+00:00"
+    "last_run_ts": "2026-12-01T10:30:35.507819+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -558,17 +558,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "LTCUSDT:breakout:1794820520706",
-        "symbol": "LTCUSDT",
-        "engine": "breakout",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1794825025.9538987,
-        "signal_ts": 1794820520.7079744
-      },
       {
         "id": "ZECUSDT:pullback:1794834044241",
         "symbol": "ZECUSDT",
