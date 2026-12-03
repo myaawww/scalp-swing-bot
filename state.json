@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-03T17:00:44.956640+00:00"
+    "last_run_ts": "2026-12-03T17:15:27.618666+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -983,7 +983,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796314535.5462136,
-      "last_checked_ts": 1796316300000,
+      "last_checked_ts": 1796317200000,
       "sl_buffer_used": 0.123896200435089,
       "mae": 0.0,
       "sfp_purity": 0.4962686557905522,
