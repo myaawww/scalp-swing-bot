@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-03T23:30:34.954835+00:00"
+    "last_run_ts": "2026-12-03T23:45:38.140479+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -807,6 +807,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1796328933.0245898,
         "signal_ts": 1796321734.7164752
+      },
+      {
+        "id": "SILVER:liquidity_sweep:1796314535545",
+        "symbol": "SILVER",
+        "engine": "liquidity_sweep",
+        "result": "win",
+        "realized_r": 2.6005178498313235,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_win_not_causally_attributable",
+        "resolved_ts": 1796341535.611504,
+        "signal_ts": 1796314535.5462136
       }
     ]
   },
@@ -957,54 +968,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "SILVER:liquidity_sweep:1796314535545": {
-      "id": "SILVER:liquidity_sweep:1796314535545",
-      "symbol": "SILVER",
-      "engine": "liquidity_sweep",
-      "direction": "short",
-      "entry": 46.571,
-      "sl": 46.886765200435086,
-      "tp1": 45.813,
-      "tp2": 45.749846959912986,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.6792537311581104,
-      "regime_fit": [
-        "reversal",
-        "ranging",
-        "high_vol"
-      ],
-      "confluences": {
-        "sweep_purity": 0.4962686557905522
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.7002589249156639,
-      "rr_tp1": 2.4005178498313278,
-      "rr_tp2": 2.6005178498313235,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.6883780226125815,
-      "tier": "A",
-      "tp1_hit": true,
-      "tp1_hit_ts": 1796338800000,
-      "asset_class": "metal",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1796314535.5462136,
-      "last_checked_ts": 1796339700000,
-      "sl_buffer_used": 0.123896200435089,
-      "mae": 0.0,
-      "sfp_purity": 0.4962686557905522,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11203
     },
     "ZECUSDT:momentum:1796324454188": {
       "id": "ZECUSDT:momentum:1796324454188",
@@ -1580,11 +1543,16 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "SILVER|high_vol|15m|liquidity_sweep": {
+        "n": 1,
+        "wins": 1,
+        "sum_r": 2.6005178498313235
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 9,
+        "n": 10,
         "n_since_last_gate": 7,
         "by_key": {
           "global": {
@@ -1624,17 +1592,21 @@
       "calib|mean_reversion|low": {
         "n": 1,
         "wins": 0
+      },
+      "calib|liquidity_sweep|mid": {
+        "n": 1,
+        "wins": 1
       }
     },
     "totals": {
-      "signals": 10,
-      "wins": 2,
+      "signals": 11,
+      "wins": 3,
       "losses": 8,
       "expired": 1,
-      "sum_r": 1.4000000000000234,
-      "gross_profit_r": 9.400000000000023,
+      "sum_r": 4.000517849831347,
+      "gross_profit_r": 12.000517849831347,
       "gross_loss_r": 8.0,
-      "sum_hold_minutes": 4601.02518312931
+      "sum_hold_minutes": 5051.0262713034945
     }
   }
 }
