@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-03T06:00:41.560000+00:00"
+    "last_run_ts": "2026-12-03T06:15:26.145761+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -475,17 +475,22 @@
         "n": 1,
         "wins": 1,
         "sum_r": 3.9994659546061313
+      },
+      "ZECUSDT|ranging|15m|reversal": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 37,
-        "n_since_last_gate": 22,
+        "n": 38,
+        "n_since_last_gate": 23,
         "by_key": {
           "global": {
-            "n": 22,
-            "n_since_last_gate": 2,
-            "n_since_last_fast_gate": 2,
+            "n": 23,
+            "n_since_last_gate": 3,
+            "n_since_last_fast_gate": 3,
             "fast_gate_ever_fired": true
           }
         }
@@ -543,17 +548,21 @@
       "calib|order_block|mid": {
         "n": 2,
         "wins": 1
+      },
+      "calib|reversal|mid": {
+        "n": 1,
+        "wins": 0
       }
     },
     "totals": {
-      "signals": 39,
+      "signals": 40,
       "wins": 15,
-      "losses": 24,
+      "losses": 25,
       "expired": 8,
-      "sum_r": 28.36294393727812,
+      "sum_r": 27.36294393727812,
       "gross_profit_r": 52.362943937278125,
-      "gross_loss_r": 24.0,
-      "sum_hold_minutes": 28976.28378728629
+      "gross_loss_r": 25.0,
+      "sum_hold_minutes": 29006.22915606897
     }
   },
   "tier2": {
@@ -755,6 +764,17 @@
         "adaptive_delta": "no_change_win_not_causally_attributable",
         "resolved_ts": 1796112041.5465307,
         "signal_ts": 1795924893.9278805
+      },
+      {
+        "id": "ZECUSDT:reversal:1796276726146",
+        "symbol": "ZECUSDT",
+        "engine": "reversal",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1796278522.871358,
+        "signal_ts": 1796276726.149231
       }
     ]
   },
@@ -1003,54 +1023,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "ZECUSDT:reversal:1796276726146": {
-      "id": "ZECUSDT:reversal:1796276726146",
-      "symbol": "ZECUSDT",
-      "engine": "reversal",
-      "direction": "long",
-      "entry": 746.59,
-      "sl": 736.3608,
-      "tp1": 768.96,
-      "tp2": 771.00584,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.6574257425565302,
-      "regime_fit": [
-        "reversal",
-        "ranging"
-      ],
-      "confluences": {
-        "premium_discount_align": 1.0,
-        "sweep_purity": 0.7161716170435343
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.5934383920541206,
-      "rr_tp1": 2.1868767841082413,
-      "rr_tp2": 2.3868767841082414,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.7469438428042476,
-      "tier": "A",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1796276726.149231,
-      "last_checked_ts": 1796276726149,
-      "sl_buffer_used": 2.9699999999999136,
-      "mae": 0.0,
-      "sfp_purity": 0.7161716170435343,
-      "regime_at_entry": {
-        "label": "ranging",
-        "macro_bias": "bear"
-      },
-      "regime_label": "ranging",
-      "thin_margin_pass": false,
-      "tg_message_id": 11178
     }
   },
   "daily_summary_date": "2026-12-02",
