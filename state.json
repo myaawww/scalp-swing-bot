@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-03T16:01:40.799787+00:00"
+    "last_run_ts": "2026-12-03T16:15:36.086128+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -946,6 +946,54 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
+    },
+    "SILVER:liquidity_sweep:1796314535545": {
+      "id": "SILVER:liquidity_sweep:1796314535545",
+      "symbol": "SILVER",
+      "engine": "liquidity_sweep",
+      "direction": "short",
+      "entry": 46.571,
+      "sl": 46.886765200435086,
+      "tp1": 45.813,
+      "tp2": 45.749846959912986,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.6792537311581104,
+      "regime_fit": [
+        "reversal",
+        "ranging",
+        "high_vol"
+      ],
+      "confluences": {
+        "sweep_purity": 0.4962686557905522
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.7002589249156639,
+      "rr_tp1": 2.4005178498313278,
+      "rr_tp2": 2.6005178498313235,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.6883780226125815,
+      "tier": "A",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "metal",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1796314535.5462136,
+      "last_checked_ts": 1796314535546,
+      "sl_buffer_used": 0.123896200435089,
+      "mae": 0.0,
+      "sfp_purity": 0.4962686557905522,
+      "regime_at_entry": {
+        "label": "high_vol",
+        "macro_bias": "bear"
+      },
+      "regime_label": "high_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 11203
     }
   },
   "daily_summary_date": "2026-12-03",
