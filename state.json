@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-03T20:01:39.658899+00:00"
+    "last_run_ts": "2026-12-03T20:15:51.370704+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -362,9 +362,9 @@
         "sum_r": 0.5787375415282239
       },
       "XRPUSDT|high_vol|15m|breakout": {
-        "n": 1,
+        "n": 2,
         "wins": 0,
-        "sum_r": -1.0
+        "sum_r": -2.0
       },
       "DOGEUSDT|high_vol|15m|liquidity_sweep": {
         "n": 1,
@@ -494,13 +494,13 @@
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 40,
-        "n_since_last_gate": 23,
+        "n": 41,
+        "n_since_last_gate": 24,
         "by_key": {
           "global": {
-            "n": 23,
-            "n_since_last_gate": 3,
-            "n_since_last_fast_gate": 3,
+            "n": 24,
+            "n_since_last_gate": 4,
+            "n_since_last_fast_gate": 4,
             "fast_gate_ever_fired": true
           }
         }
@@ -536,7 +536,7 @@
         "wins": 4
       },
       "calib|breakout|mid": {
-        "n": 20,
+        "n": 21,
         "wins": 9
       },
       "calib|liquidity_sweep|high": {
@@ -565,14 +565,14 @@
       }
     },
     "totals": {
-      "signals": 42,
+      "signals": 43,
       "wins": 17,
-      "losses": 25,
+      "losses": 26,
       "expired": 8,
-      "sum_r": 36.76294393727812,
+      "sum_r": 35.76294393727812,
       "gross_profit_r": 61.76294393727812,
-      "gross_loss_r": 25.0,
-      "sum_hold_minutes": 84535.54588570198
+      "gross_loss_r": 26.0,
+      "sum_hold_minutes": 84655.5176876108
     }
   },
   "tier2": {
@@ -796,6 +796,17 @@
         "adaptive_delta": "engine_weights[momentum] += step",
         "resolved_ts": 1796302840.8243508,
         "signal_ts": 1794634230.6140053
+      },
+      {
+        "id": "XRPUSDT:breakout:1796321734714",
+        "symbol": "XRPUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1796328933.0245898,
+        "signal_ts": 1796321734.7164752
       }
     ]
   },
@@ -983,7 +994,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796314535.5462136,
-      "last_checked_ts": 1796327100000,
+      "last_checked_ts": 1796328000000,
       "sl_buffer_used": 0.123896200435089,
       "mae": 0.0,
       "sfp_purity": 0.4962686557905522,
@@ -994,55 +1005,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11203
-    },
-    "XRPUSDT:breakout:1796321734714": {
-      "id": "XRPUSDT:breakout:1796321734714",
-      "symbol": "XRPUSDT",
-      "engine": "breakout",
-      "direction": "short",
-      "entry": 0.84586,
-      "sl": 0.8559483831221518,
-      "tp1": 0.8236655571312658,
-      "tp2": 0.7984445993258861,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000023,
-      "rr_tp1": 2.2000000000000046,
-      "rr_tp2": 4.700000000000005,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.9857693539231788,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1796321734.7164752,
-      "last_checked_ts": 1796327100000,
-      "sl_buffer_used": 0.003990000000000049,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11212
     },
     "ZECUSDT:momentum:1796324454188": {
       "id": "ZECUSDT:momentum:1796324454188",
