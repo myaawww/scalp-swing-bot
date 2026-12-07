@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-07T23:00:44.199419+00:00"
+    "last_run_ts": "2026-12-07T23:15:24.250974+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -597,17 +597,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "AAVEUSDT:breakout:1795386629655",
-        "symbol": "AAVEUSDT",
-        "engine": "breakout",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1795389323.0007558,
-        "signal_ts": 1795386629.6568384
-      },
       {
         "id": "SILVER:pullback:1795392104446",
         "symbol": "SILVER",
