@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-08T14:00:45.312070+00:00"
+    "last_run_ts": "2026-12-08T14:15:28.527233+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -597,17 +597,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "HYPEUSDT:breakout:1795341644355",
-        "symbol": "HYPEUSDT",
-        "engine": "breakout",
-        "result": "win",
-        "realized_r": 4.6999999999999895,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[breakout] += step",
-        "resolved_ts": 1795442448.1083176,
-        "signal_ts": 1795341644.3564796
-      },
       {
         "id": "SILVER:trend_continuation:1795485640165",
         "symbol": "SILVER",
