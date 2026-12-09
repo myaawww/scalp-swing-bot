@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-09T03:45:24.750046+00:00"
+    "last_run_ts": "2026-12-09T04:01:38.354394+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -598,17 +598,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "SILVER:trend_continuation:1795485640165",
-        "symbol": "SILVER",
-        "engine": "trend_continuation",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "correct_read_poor_rr",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1795492834.4175012,
-        "signal_ts": 1795485640.1657636
-      },
-      {
         "id": "SILVER:pullback:1795615246057",
         "symbol": "SILVER",
         "engine": "pullback",
@@ -791,7 +780,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796781600000,
+      "last_checked_ts": 1796785200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -840,7 +829,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1796781600000,
+      "last_checked_ts": 1796785200000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -878,7 +867,7 @@
       "ev_estimate": 0.6136821935715522,
       "rr_tp1": 2.2273643871431044,
       "rr_tp2": 2.4273643871431063,
-      "pending_bars_elapsed": 8,
+      "pending_bars_elapsed": 9,
       "pending_expiry_bars": 12,
       "entry_filled": false,
       "score": 0.7695123596624612,
@@ -889,7 +878,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796644898.2308154,
-      "last_checked_ts": 1796760000000,
+      "last_checked_ts": 1796774400000,
       "sl_buffer_used": 0.9325743071855138,
       "mae": 0.0,
       "sfp_purity": 1.0,
