@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-09T15:45:25.977514+00:00"
+    "last_run_ts": "2026-12-09T16:01:43.204717+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -588,7 +588,7 @@
       "signals": 47,
       "wins": 19,
       "losses": 28,
-      "expired": 9,
+      "expired": 10,
       "sum_r": 43.16294393727813,
       "gross_profit_r": 71.16294393727813,
       "gross_loss_r": 28.0,
@@ -780,7 +780,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796824800000,
+      "last_checked_ts": 1796828400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -829,7 +829,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1796824800000,
+      "last_checked_ts": 1796828400000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -840,55 +840,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11214
-    },
-    "SOLUSDT:order_block:1796644898227": {
-      "id": "SOLUSDT:order_block:1796644898227",
-      "symbol": "SOLUSDT",
-      "engine": "order_block",
-      "direction": "long",
-      "entry": 65.54599999999999,
-      "sl": 63.13642569281449,
-      "tp1": 70.913,
-      "tp2": 71.3949148614371,
-      "entry_kind": "pending",
-      "timeframe": "4h",
-      "confidence_raw": 0.6,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear",
-        "expansion"
-      ],
-      "confluences": {
-        "htf_ob_quality": 0.9527824863724955
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6136821935715522,
-      "rr_tp1": 2.2273643871431044,
-      "rr_tp2": 2.4273643871431063,
-      "pending_bars_elapsed": 11,
-      "pending_expiry_bars": 12,
-      "entry_filled": false,
-      "score": 0.7695123596624612,
-      "tier": "A",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1796644898.2308154,
-      "last_checked_ts": 1796803200000,
-      "sl_buffer_used": 0.9325743071855138,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11338
     }
   },
   "daily_summary_date": "2026-12-09",
