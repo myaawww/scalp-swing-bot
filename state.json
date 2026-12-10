@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-10T17:45:29.238101+00:00"
+    "last_run_ts": "2026-12-10T18:00:46.897896+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -598,17 +598,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "SILVER:pullback:1795615246057",
-        "symbol": "SILVER",
-        "engine": "pullback",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1795629646.488328,
-        "signal_ts": 1795615246.0583327
-      },
-      {
         "id": "SILVER:mean_reversion:1795748443688",
         "symbol": "SILVER",
         "engine": "mean_reversion",
@@ -780,7 +769,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796918400000,
+      "last_checked_ts": 1796922000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -829,7 +818,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1796918400000,
+      "last_checked_ts": 1796922000000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
