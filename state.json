@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-11T07:45:24.050783+00:00"
+    "last_run_ts": "2026-12-11T08:01:47.722538+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -515,17 +515,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "NEARUSDT|low_vol|1h|range_trading": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 46,
-        "n_since_last_gate": 27,
+        "n": 47,
+        "n_since_last_gate": 28,
         "by_key": {
           "global": {
-            "n": 27,
-            "n_since_last_gate": 7,
-            "n_since_last_fast_gate": 7,
+            "n": 28,
+            "n_since_last_gate": 8,
+            "n_since_last_fast_gate": 8,
             "fast_gate_ever_fired": true
           }
         }
@@ -589,19 +594,19 @@
         "wins": 0
       },
       "calib|range_trading|low": {
-        "n": 1,
+        "n": 2,
         "wins": 0
       }
     },
     "totals": {
-      "signals": 48,
+      "signals": 49,
       "wins": 19,
-      "losses": 29,
+      "losses": 30,
       "expired": 10,
-      "sum_r": 42.16294393727813,
+      "sum_r": 41.16294393727813,
       "gross_profit_r": 71.16294393727813,
-      "gross_loss_r": 29.0,
-      "sum_hold_minutes": 147759.2873749296
+      "gross_loss_r": 30.0,
+      "sum_hold_minutes": 148238.37433531287
     }
   },
   "tier2": {
@@ -748,6 +753,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1796965252.4181263,
         "signal_ts": 1796958042.2491062
+      },
+      {
+        "id": "NEARUSDT:range_trading:1796947301313",
+        "symbol": "NEARUSDT",
+        "engine": "range_trading",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1796976046.5342846,
+        "signal_ts": 1796947301.3166616
       }
     ]
   },
@@ -789,7 +805,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1796968800000,
+      "last_checked_ts": 1796972400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -838,7 +854,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1796968800000,
+      "last_checked_ts": 1796972400000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -849,57 +865,9 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11214
-    },
-    "NEARUSDT:range_trading:1796947301313": {
-      "id": "NEARUSDT:range_trading:1796947301313",
-      "symbol": "NEARUSDT",
-      "engine": "range_trading",
-      "direction": "long",
-      "entry": 2.6174,
-      "sl": 2.5749020169391694,
-      "tp1": 2.82687,
-      "tp2": 2.835369596612166,
-      "entry_kind": "market",
-      "timeframe": "1h",
-      "confidence_raw": 0.45,
-      "regime_fit": [
-        "ranging",
-        "consolidation",
-        "low_vol"
-      ],
-      "confluences": {
-        "range_edge_proximity": 0.6015510094932499
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 1.9644698984910653,
-      "rr_tp1": 4.928939796982131,
-      "rr_tp2": 5.128939796982126,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8360341957552133,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1796947301.3166616,
-      "last_checked_ts": 1796968800000,
-      "sl_buffer_used": 0.02110000000000012,
-      "mae": 0.016002016939169472,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "neutral"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11439
     }
   },
-  "daily_summary_date": "2026-12-10",
+  "daily_summary_date": "2026-12-11",
   "tier1_tradfi": {
     "adaptive_params": {
       "engine_weights": {
