@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-12T06:00:39.156128+00:00"
+    "last_run_ts": "2026-12-12T06:15:25.063855+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -611,17 +611,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "SILVER:mean_reversion:1795748443688",
-        "symbol": "SILVER",
-        "engine": "mean_reversion",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1795759244.3846133,
-        "signal_ts": 1795748443.6888373
-      },
       {
         "id": "AAVEUSDT:order_block:1795924893927",
         "symbol": "AAVEUSDT",
