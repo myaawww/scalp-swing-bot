@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-12T23:00:40.177882+00:00"
+    "last_run_ts": "2026-12-12T23:15:25.820552+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -520,17 +520,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "NEARUSDT|ranging|15m|liquidity_sweep": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 47,
-        "n_since_last_gate": 28,
+        "n": 48,
+        "n_since_last_gate": 29,
         "by_key": {
           "global": {
-            "n": 28,
-            "n_since_last_gate": 8,
-            "n_since_last_fast_gate": 8,
+            "n": 29,
+            "n_since_last_gate": 9,
+            "n_since_last_fast_gate": 0,
             "fast_gate_ever_fired": true
           }
         }
@@ -570,7 +575,7 @@
         "wins": 9
       },
       "calib|liquidity_sweep|high": {
-        "n": 5,
+        "n": 6,
         "wins": 0
       },
       "calib|momentum|mid": {
@@ -599,14 +604,14 @@
       }
     },
     "totals": {
-      "signals": 49,
+      "signals": 50,
       "wins": 19,
-      "losses": 30,
+      "losses": 31,
       "expired": 10,
-      "sum_r": 41.16294393727813,
+      "sum_r": 40.16294393727813,
       "gross_profit_r": 71.16294393727813,
-      "gross_loss_r": 30.0,
-      "sum_hold_minutes": 148238.37433531287
+      "gross_loss_r": 31.0,
+      "sum_hold_minutes": 148448.34767869714
     }
   },
   "tier2": {
@@ -753,6 +758,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1796976046.5342846,
         "signal_ts": 1796947301.3166616
+      },
+      {
+        "id": "NEARUSDT:liquidity_sweep:1797104724320",
+        "symbol": "NEARUSDT",
+        "engine": "liquidity_sweep",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 29/48 of genuine_variance; category 48/31 of all losses)",
+        "resolved_ts": 1797117322.7229552,
+        "signal_ts": 1797104724.3223522
       }
     ]
   },
@@ -854,54 +870,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11214
-    },
-    "NEARUSDT:liquidity_sweep:1797104724320": {
-      "id": "NEARUSDT:liquidity_sweep:1797104724320",
-      "symbol": "NEARUSDT",
-      "engine": "liquidity_sweep",
-      "direction": "long",
-      "entry": 2.4927,
-      "sl": 2.4743788016077732,
-      "tp1": 2.545,
-      "tp2": 2.548664239678445,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.7620512587113848,
-      "regime_fit": [
-        "reversal",
-        "ranging",
-        "high_vol"
-      ],
-      "confluences": {
-        "sweep_purity": 0.9102562935569241
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.9273083801709447,
-      "rr_tp1": 2.8546167603418895,
-      "rr_tp2": 3.05461676034188,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8126148992569944,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797104724.3223522,
-      "last_checked_ts": 1797115500000,
-      "sl_buffer_used": 0.0060574983922263344,
-      "mae": 0.0,
-      "sfp_purity": 0.9102562935569241,
-      "regime_at_entry": {
-        "label": "ranging",
-        "macro_bias": "neutral"
-      },
-      "regime_label": "ranging",
-      "thin_margin_pass": false,
-      "tg_message_id": 11492
     }
   },
   "daily_summary_date": "2026-12-12",
