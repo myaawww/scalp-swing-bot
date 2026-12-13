@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-13T20:45:27.806811+00:00"
+    "last_run_ts": "2026-12-13T21:00:42.074340+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -607,7 +607,7 @@
       "signals": 50,
       "wins": 19,
       "losses": 31,
-      "expired": 10,
+      "expired": 11,
       "sum_r": 40.16294393727813,
       "gross_profit_r": 71.16294393727813,
       "gross_loss_r": 31.0,
@@ -810,7 +810,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797188400000,
+      "last_checked_ts": 1797192000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -859,7 +859,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1797188400000,
+      "last_checked_ts": 1797192000000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -870,54 +870,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11214
-    },
-    "BTCUSDT:pullback:1797156039070": {
-      "id": "BTCUSDT:pullback:1797156039070",
-      "symbol": "BTCUSDT",
-      "engine": "pullback",
-      "direction": "short",
-      "entry": 48504.5,
-      "sl": 48815.0,
-      "tp1": 47625.0,
-      "tp2": 47562.9,
-      "entry_kind": "pending",
-      "timeframe": "1h",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear"
-      ],
-      "confluences": {
-        "ob_retest": 0.6596269141713726
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.9162640901771337,
-      "rr_tp1": 2.8325281803542675,
-      "rr_tp2": 3.0325281803542627,
-      "pending_bars_elapsed": 9,
-      "pending_expiry_bars": 10,
-      "entry_filled": false,
-      "score": 0.788420710528828,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797156039.072512,
-      "last_checked_ts": 1797188400000,
-      "sl_buffer_used": 145.0,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11501
     }
   },
   "daily_summary_date": "2026-12-13",
