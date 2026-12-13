@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-13T14:45:22.630124+00:00"
+    "last_run_ts": "2026-12-13T15:00:49.696274+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -810,7 +810,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797166800000,
+      "last_checked_ts": 1797170400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -859,7 +859,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1797166800000,
+      "last_checked_ts": 1797170400000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -896,7 +896,7 @@
       "ev_estimate": 0.9162640901771337,
       "rr_tp1": 2.8325281803542675,
       "rr_tp2": 3.0325281803542627,
-      "pending_bars_elapsed": 3,
+      "pending_bars_elapsed": 4,
       "pending_expiry_bars": 10,
       "entry_filled": false,
       "score": 0.788420710528828,
@@ -907,7 +907,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1797156039.072512,
-      "last_checked_ts": 1797166800000,
+      "last_checked_ts": 1797170400000,
       "sl_buffer_used": 145.0,
       "mae": 0.0,
       "sfp_purity": 1.0,
