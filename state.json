@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-14T10:45:29.392570+00:00"
+    "last_run_ts": "2026-12-14T11:00:44.626923+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -769,6 +769,17 @@
         "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 29/48 of genuine_variance; category 48/31 of all losses)",
         "resolved_ts": 1797117322.7229552,
         "signal_ts": 1797104724.3223522
+      },
+      {
+        "id": "GOLD:pullback:1797225323936",
+        "symbol": "GOLD",
+        "engine": "pullback",
+        "result": "win",
+        "realized_r": 3.99651291256139,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_win_not_causally_attributable",
+        "resolved_ts": 1797246039.1620083,
+        "signal_ts": 1797225323.9373267
       }
     ]
   },
@@ -810,7 +821,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797238800000,
+      "last_checked_ts": 1797242400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -859,7 +870,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1796324454.1899421,
-      "last_checked_ts": 1797238800000,
+      "last_checked_ts": 1797242400000,
       "sl_buffer_used": 13.899115637165394,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -870,54 +881,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11214
-    },
-    "GOLD:pullback:1797225323936": {
-      "id": "GOLD:pullback:1797225323936",
-      "symbol": "GOLD",
-      "engine": "pullback",
-      "direction": "short",
-      "entry": 3717.0,
-      "sl": 3725.5078072283463,
-      "tp1": 3684.7,
-      "tp2": 3682.9984385543307,
-      "entry_kind": "pending",
-      "timeframe": "1h",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear"
-      ],
-      "confluences": {
-        "ob_retest": 0.6318380331959778
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 1.3982564562807058,
-      "rr_tp1": 3.7965129125614117,
-      "rr_tp2": 3.99651291256139,
-      "pending_bars_elapsed": 1,
-      "pending_expiry_bars": 10,
-      "entry_filled": true,
-      "score": 0.8202327160167603,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "metal",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797225323.9373267,
-      "last_checked_ts": 1797238800000,
-      "sl_buffer_used": 2.907807228346246,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11511
     }
   },
   "daily_summary_date": "2026-12-14",
@@ -1307,11 +1270,16 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "GOLD|low_vol|1h|pullback": {
+        "n": 1,
+        "wins": 1,
+        "sum_r": 3.99651291256139
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 11,
+        "n": 12,
         "n_since_last_gate": 8,
         "by_key": {
           "global": {
@@ -1341,8 +1309,8 @@
         "wins": 2
       },
       "calib|pullback|mid": {
-        "n": 4,
-        "wins": 0
+        "n": 5,
+        "wins": 1
       },
       "calib|trend_continuation|mid": {
         "n": 1,
@@ -1362,14 +1330,14 @@
       }
     },
     "totals": {
-      "signals": 12,
-      "wins": 3,
+      "signals": 13,
+      "wins": 4,
       "losses": 9,
       "expired": 1,
-      "sum_r": 3.000517849831347,
-      "gross_profit_r": 12.000517849831347,
+      "sum_r": 6.997030762392737,
+      "gross_profit_r": 15.997030762392736,
       "gross_loss_r": 9.0,
-      "sum_hold_minutes": 5290.866103895505
+      "sum_hold_minutes": 5636.119848589103
     }
   }
 }
