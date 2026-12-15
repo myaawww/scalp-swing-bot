@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-15T18:45:19.509630+00:00"
+    "last_run_ts": "2026-12-15T19:00:33.952578+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -535,17 +535,22 @@
         "n": 1,
         "wins": 1,
         "sum_r": 2.3113861386138312
+      },
+      "ETHUSDT|low_vol|1h|trend_continuation": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 50,
-        "n_since_last_gate": 30,
+        "n": 51,
+        "n_since_last_gate": 31,
         "by_key": {
           "global": {
-            "n": 30,
-            "n_since_last_gate": 10,
-            "n_since_last_fast_gate": 1,
+            "n": 31,
+            "n_since_last_gate": 11,
+            "n_since_last_fast_gate": 2,
             "fast_gate_ever_fired": true
           }
         }
@@ -577,7 +582,7 @@
     },
     "calibration": {
       "calib|trend_continuation|mid": {
-        "n": 8,
+        "n": 9,
         "wins": 5
       },
       "calib|breakout|mid": {
@@ -614,14 +619,14 @@
       }
     },
     "totals": {
-      "signals": 52,
+      "signals": 53,
       "wins": 20,
-      "losses": 32,
+      "losses": 33,
       "expired": 11,
-      "sum_r": 41.47433007589196,
+      "sum_r": 40.47433007589196,
       "gross_profit_r": 73.47433007589196,
-      "gross_loss_r": 32.0,
-      "sum_hold_minutes": 164588.10650068524
+      "gross_loss_r": 33.0,
+      "sum_hold_minutes": 164948.05554073653
     }
   },
   "tier2": {
@@ -812,6 +817,17 @@
         "adaptive_delta": "engine_weights[trend_continuation] += step",
         "resolved_ts": 1797350434.4467077,
         "signal_ts": 1797339633.4612436
+      },
+      {
+        "id": "ETHUSDT:trend_continuation:1797339632792",
+        "symbol": "ETHUSDT",
+        "engine": "trend_continuation",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1797361229.7375956,
+        "signal_ts": 1797339632.7951925
       }
     ]
   },
@@ -853,7 +869,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797354000000,
+      "last_checked_ts": 1797357600000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -913,55 +929,6 @@
       "regime_label": "low_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11569
-    },
-    "ETHUSDT:trend_continuation:1797339632792": {
-      "id": "ETHUSDT:trend_continuation:1797339632792",
-      "symbol": "ETHUSDT",
-      "engine": "trend_continuation",
-      "direction": "short",
-      "entry": 1401.1,
-      "sl": 1417.3177158104186,
-      "tp1": 1365.0,
-      "tp2": 1361.7564568379162,
-      "entry_kind": "market",
-      "timeframe": "1h",
-      "confidence_raw": 0.6,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear"
-      ],
-      "confluences": {
-        "ema_stack_aligned": 1.0,
-        "htf_agreement": 0.8
-      },
-      "mtf_alignment": 0.85,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6129804104967842,
-      "rr_tp1": 2.2259608209935684,
-      "rr_tp2": 2.425960820993574,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.9141633229308816,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797339632.7951925,
-      "last_checked_ts": 1797354000000,
-      "sl_buffer_used": 6.31771581041847,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11574
     }
   },
   "daily_summary_date": "2026-12-15",
