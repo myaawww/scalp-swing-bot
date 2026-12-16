@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-16T18:45:21.480784+00:00"
+    "last_run_ts": "2026-12-16T19:00:33.332358+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -817,6 +817,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1797361229.7375956,
         "signal_ts": 1797339632.7951925
+      },
+      {
+        "id": "SP500:pullback:1797390921048",
+        "symbol": "SP500",
+        "engine": "pullback",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1797447629.1375725,
+        "signal_ts": 1797390921.0497108
       }
     ]
   },
@@ -858,7 +869,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797440400000,
+      "last_checked_ts": 1797444000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -918,54 +929,6 @@
       "regime_label": "low_vol",
       "thin_margin_pass": false,
       "tg_message_id": 11569
-    },
-    "SP500:pullback:1797390921048": {
-      "id": "SP500:pullback:1797390921048",
-      "symbol": "SP500",
-      "engine": "pullback",
-      "direction": "short",
-      "entry": 6941.25,
-      "sl": 6970.208346648802,
-      "tp1": 6877.541637372636,
-      "tp2": 6805.145770750631,
-      "entry_kind": "pending",
-      "timeframe": "1h",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear"
-      ],
-      "confluences": {
-        "ob_retest": 0.736722673172565
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.5999999999999968,
-      "rr_tp1": 2.1999999999999935,
-      "rr_tp2": 4.699999999999994,
-      "pending_bars_elapsed": 1,
-      "pending_expiry_bars": 10,
-      "entry_filled": true,
-      "score": 0.7224054066590035,
-      "tier": "A",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "index",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797390921.0497108,
-      "last_checked_ts": 1797440400000,
-      "sl_buffer_used": 12.0083466488023,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "bear",
-        "macro_bias": "bear"
-      },
-      "regime_label": "bear",
-      "thin_margin_pass": false,
-      "tg_message_id": 11629
     }
   },
   "daily_summary_date": "2026-12-16",
@@ -1360,17 +1323,22 @@
         "n": 1,
         "wins": 1,
         "sum_r": 3.99651291256139
+      },
+      "SP500|bear|1h|pullback": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 12,
-        "n_since_last_gate": 8,
+        "n": 13,
+        "n_since_last_gate": 9,
         "by_key": {
           "global": {
-            "n": 8,
-            "n_since_last_gate": 8,
-            "n_since_last_fast_gate": 3,
+            "n": 9,
+            "n_since_last_gate": 9,
+            "n_since_last_fast_gate": 4,
             "fast_gate_ever_fired": true
           }
         }
@@ -1394,7 +1362,7 @@
         "wins": 2
       },
       "calib|pullback|mid": {
-        "n": 5,
+        "n": 6,
         "wins": 1
       },
       "calib|trend_continuation|mid": {
@@ -1415,14 +1383,14 @@
       }
     },
     "totals": {
-      "signals": 13,
+      "signals": 14,
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "expired": 1,
-      "sum_r": 6.997030762392737,
+      "sum_r": 5.997030762392737,
       "gross_profit_r": 15.997030762392736,
-      "gross_loss_r": 9.0,
-      "sum_hold_minutes": 5636.119848589103
+      "gross_loss_r": 10.0,
+      "sum_hold_minutes": 6581.254646285375
     }
   }
 }
