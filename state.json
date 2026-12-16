@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-16T05:45:18.412865+00:00"
+    "last_run_ts": "2026-12-16T06:00:35.844507+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -869,7 +869,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797393600000,
+      "last_checked_ts": 1797397200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -957,7 +957,7 @@
       "rr_tp2": 4.699999999999994,
       "pending_bars_elapsed": 1,
       "pending_expiry_bars": 10,
-      "entry_filled": false,
+      "entry_filled": true,
       "score": 0.7224054066590035,
       "tier": "A",
       "tp1_hit": false,
@@ -966,7 +966,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1797390921.0497108,
-      "last_checked_ts": 1797393600000,
+      "last_checked_ts": 1797397200000,
       "sl_buffer_used": 12.0083466488023,
       "mae": 0.0,
       "sfp_purity": 1.0,
