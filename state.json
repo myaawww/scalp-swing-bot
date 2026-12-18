@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-18T10:00:31.633378+00:00"
+    "last_run_ts": "2026-12-18T10:15:23.263223+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -631,17 +631,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "BTCUSDT:momentum:1794628890271",
-        "symbol": "BTCUSDT",
-        "engine": "momentum",
-        "result": "win",
-        "realized_r": 4.700000000000001,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[momentum] += step",
-        "resolved_ts": 1796292039.0662243,
-        "signal_ts": 1794628890.2727919
-      },
       {
         "id": "BNBUSDT:momentum:1794634230612",
         "symbol": "BNBUSDT",
