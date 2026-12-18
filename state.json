@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-18T12:45:23.729913+00:00"
+    "last_run_ts": "2026-12-18T13:00:52.166033+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -632,17 +632,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "BNBUSDT:momentum:1794634230612",
-        "symbol": "BNBUSDT",
-        "engine": "momentum",
-        "result": "win",
-        "realized_r": 4.699999999999999,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[momentum] += step",
-        "resolved_ts": 1796302840.8243508,
-        "signal_ts": 1794634230.6140053
-      },
-      {
         "id": "XRPUSDT:breakout:1796321734714",
         "symbol": "XRPUSDT",
         "engine": "breakout",
@@ -847,7 +836,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797591600000,
+      "last_checked_ts": 1797595200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
