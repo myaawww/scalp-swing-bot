@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-18T23:45:29.515981+00:00"
+    "last_run_ts": "2026-12-19T00:01:30.560554+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -632,17 +632,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "SILVER:liquidity_sweep:1796314535545",
-        "symbol": "SILVER",
-        "engine": "liquidity_sweep",
-        "result": "win",
-        "realized_r": 2.6005178498313235,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_win_not_causally_attributable",
-        "resolved_ts": 1796341535.611504,
-        "signal_ts": 1796314535.5462136
-      },
-      {
         "id": "TAOUSDT:order_block:1796328098021",
         "symbol": "TAOUSDT",
         "engine": "order_block",
@@ -825,7 +814,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797631200000,
+      "last_checked_ts": 1797634800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -874,7 +863,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1797336090.8159094,
-      "last_checked_ts": 1797609600000,
+      "last_checked_ts": 1797624000000,
       "sl_buffer_used": 0.02119999999999944,
       "mae": 0.0,
       "sfp_purity": 1.0,
