@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-19T11:45:36.941365+00:00"
+    "last_run_ts": "2026-12-19T12:01:30.551970+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -773,6 +773,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1797447629.1375725,
         "signal_ts": 1797390921.0497108
+      },
+      {
+        "id": "COPPER:order_block:1797336090815",
+        "symbol": "COPPER",
+        "engine": "order_block",
+        "result": "win",
+        "realized_r": 5.3724550898204315,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_win_not_causally_attributable",
+        "resolved_ts": 1797681630.763864,
+        "signal_ts": 1797336090.8159094
       }
     ]
   },
@@ -814,7 +825,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797674400000,
+      "last_checked_ts": 1797678000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -825,55 +836,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "COPPER:order_block:1797336090815": {
-      "id": "COPPER:order_block:1797336090815",
-      "symbol": "COPPER",
-      "engine": "order_block",
-      "direction": "long",
-      "entry": 5.28245,
-      "sl": 5.2407,
-      "tp1": 5.4984,
-      "tp2": 5.50675,
-      "entry_kind": "pending",
-      "timeframe": "4h",
-      "confidence_raw": 0.6,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear",
-        "expansion"
-      ],
-      "confluences": {
-        "htf_ob_quality": 0.6100635713246405
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 2.086227544910214,
-      "rr_tp1": 5.172455089820428,
-      "rr_tp2": 5.3724550898204315,
-      "pending_bars_elapsed": 2,
-      "pending_expiry_bars": 12,
-      "entry_filled": true,
-      "score": 0.8385315009973344,
-      "tier": "A+",
-      "tp1_hit": true,
-      "tp1_hit_ts": 1797552000000,
-      "asset_class": "commodity",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1797336090.8159094,
-      "last_checked_ts": 1797652800000,
-      "sl_buffer_used": 0.02119999999999944,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "low_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "low_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 11569
     }
   },
   "daily_summary_date": "2026-12-19",
@@ -1273,11 +1235,16 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "COPPER|low_vol|4h|order_block": {
+        "n": 1,
+        "wins": 1,
+        "sum_r": 5.3724550898204315
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 13,
+        "n": 14,
         "n_since_last_gate": 9,
         "by_key": {
           "global": {
@@ -1325,17 +1292,21 @@
       "calib|range_trading|low": {
         "n": 1,
         "wins": 0
+      },
+      "calib|order_block|mid": {
+        "n": 1,
+        "wins": 1
       }
     },
     "totals": {
-      "signals": 14,
-      "wins": 4,
+      "signals": 15,
+      "wins": 5,
       "losses": 10,
       "expired": 1,
-      "sum_r": 5.997030762392737,
-      "gross_profit_r": 15.997030762392736,
+      "sum_r": 11.369485852213169,
+      "gross_profit_r": 21.369485852213167,
       "gross_loss_r": 10.0,
-      "sum_hold_minutes": 6581.254646285375
+      "sum_hold_minutes": 12340.253778862952
     }
   }
 }
