@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-20T14:00:31.618892+00:00"
+    "last_run_ts": "2026-12-20T14:15:25.146905+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -648,17 +648,6 @@
   },
   "tier2": {
     "trades": [
-      {
-        "id": "DOGEUSDT:momentum:1794688230144",
-        "symbol": "DOGEUSDT",
-        "engine": "momentum",
-        "result": "win",
-        "realized_r": 4.7,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[momentum] += step",
-        "resolved_ts": 1796479246.0441544,
-        "signal_ts": 1794688230.821566
-      },
       {
         "id": "SILVER:range_trading:1796652048193",
         "symbol": "SILVER",
