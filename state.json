@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-21T07:45:25.648808+00:00"
+    "last_run_ts": "2026-12-21T08:01:30.378921+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -809,7 +809,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797832800000,
+      "last_checked_ts": 1797836400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -857,7 +857,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1797807647.8231692,
-      "last_checked_ts": 1797832800000,
+      "last_checked_ts": 1797836400000,
       "sl_buffer_used": 0.8760435569750187,
       "mae": 0.42148366613437815,
       "sfp_purity": 1.0,
@@ -870,7 +870,7 @@
       "tg_message_id": 11863
     }
   },
-  "daily_summary_date": "2026-12-20",
+  "daily_summary_date": "2026-12-21",
   "tier1_tradfi": {
     "adaptive_params": {
       "engine_weights": {
