@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-22T17:45:24.954864+00:00"
+    "last_run_ts": "2026-12-22T18:00:51.984904+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -654,17 +654,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "SILVER:range_trading:1796652048193",
-        "symbol": "SILVER",
-        "engine": "range_trading",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1796666438.5841155,
-        "signal_ts": 1796652048.19416
-      },
-      {
         "id": "LINKUSDT:range_trading:1796958042247",
         "symbol": "LINKUSDT",
         "engine": "range_trading",
@@ -825,7 +814,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1797955200000,
+      "last_checked_ts": 1797958800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -862,7 +851,7 @@
       "ev_estimate": 0.8687716966973369,
       "rr_tp1": 2.737543393394674,
       "rr_tp2": 2.937543393394674,
-      "pending_bars_elapsed": 0,
+      "pending_bars_elapsed": 1,
       "pending_expiry_bars": 10,
       "entry_filled": false,
       "score": 0.7671049216763034,
@@ -873,7 +862,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1797955294.8420234,
-      "last_checked_ts": 1797955294842,
+      "last_checked_ts": 1797958800000,
       "sl_buffer_used": 0.23106372282290308,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -884,6 +873,54 @@
       "regime_label": "ranging",
       "thin_margin_pass": false,
       "tg_message_id": 11945
+    },
+    "XRPUSDT:liquidity_sweep:1797962441964": {
+      "id": "XRPUSDT:liquidity_sweep:1797962441964",
+      "symbol": "XRPUSDT",
+      "engine": "liquidity_sweep",
+      "direction": "long",
+      "entry": 0.73684,
+      "sl": 0.733310009070365,
+      "tp1": 0.74405,
+      "tp2": 0.744755998185927,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.681538305325694,
+      "regime_fit": [
+        "reversal",
+        "ranging",
+        "high_vol"
+      ],
+      "confluences": {
+        "sweep_purity": 0.5076915266284705
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.5212490830316967,
+      "rr_tp1": 2.0424981660633934,
+      "rr_tp2": 2.2424981660633874,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.6523201745955944,
+      "tier": "A",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1797962441.9666278,
+      "last_checked_ts": 1797962441966,
+      "sl_buffer_used": 0.0011699209296349873,
+      "mae": 0.0,
+      "sfp_purity": 0.5076915266284705,
+      "regime_at_entry": {
+        "label": "ranging",
+        "macro_bias": "bear"
+      },
+      "regime_label": "ranging",
+      "thin_margin_pass": false,
+      "tg_message_id": null
     }
   },
   "daily_summary_date": "2026-12-22",
