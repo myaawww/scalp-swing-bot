@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-23T20:45:23.034968+00:00"
+    "last_run_ts": "2026-12-23T21:00:52.663182+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -841,7 +841,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798052400000,
+      "last_checked_ts": 1798056000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -852,6 +852,55 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
+    },
+    "SP500:breakout:1798059651931": {
+      "id": "SP500:breakout:1798059651931",
+      "symbol": "SP500",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 7375.2,
+      "sl": 7360.699946813603,
+      "tp1": 7407.1001170100735,
+      "tp2": 7443.350249976066,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.6000000000000063,
+      "rr_tp1": 2.2000000000000126,
+      "rr_tp2": 4.700000000000013,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.8227681221721026,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "index",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798059651.9325619,
+      "last_checked_ts": 1798059651932,
+      "sl_buffer_used": 3.0400425491183762,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "expansion",
+        "macro_bias": "neutral"
+      },
+      "regime_label": "expansion",
+      "thin_margin_pass": false,
+      "tg_message_id": 11983
     }
   },
   "daily_summary_date": "2026-12-23",
