@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T18:15:24.056062+00:00"
+    "last_run_ts": "2026-12-24T18:30:31.255998+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -565,17 +565,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "BTCUSDT|trending|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 55,
-        "n_since_last_gate": 33,
+        "n": 56,
+        "n_since_last_gate": 34,
         "by_key": {
           "global": {
-            "n": 33,
-            "n_since_last_gate": 13,
-            "n_since_last_fast_gate": 4,
+            "n": 34,
+            "n_since_last_gate": 14,
+            "n_since_last_fast_gate": 0,
             "fast_gate_ever_fired": true
           }
         }
@@ -623,7 +628,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 23,
+        "n": 24,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -656,14 +661,14 @@
       }
     },
     "totals": {
-      "signals": 58,
+      "signals": 59,
       "wins": 22,
-      "losses": 36,
+      "losses": 37,
       "expired": 12,
-      "sum_r": 42.42269868551607,
+      "sum_r": 41.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 36.0,
-      "sum_hold_minutes": 167061.56530234418
+      "gross_loss_r": 37.0,
+      "sum_hold_minutes": 167256.53108518125
     }
   },
   "tier2": {
@@ -854,6 +859,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798133429.9295626,
         "signal_ts": 1798125331.0036411
+      },
+      {
+        "id": "BTCUSDT:breakout:1798125330287",
+        "symbol": "BTCUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 34/56 of genuine_variance; category 56/37 of all losses)",
+        "resolved_ts": 1798137028.2378263,
+        "signal_ts": 1798125330.2908561
       }
     ]
   },
@@ -944,7 +960,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798135200000,
+      "last_checked_ts": 1798136100000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -993,7 +1009,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798101032.2052808,
-      "last_checked_ts": 1798135200000,
+      "last_checked_ts": 1798136100000,
       "sl_buffer_used": 0.08796845931031863,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1042,7 +1058,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798135200000,
+      "last_checked_ts": 1798136100000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1139,7 +1155,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798124432.0510454,
-      "last_checked_ts": 1798135200000,
+      "last_checked_ts": 1798136100000,
       "sl_buffer_used": 0.001963756886938961,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1150,55 +1166,6 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12020
-    },
-    "BTCUSDT:breakout:1798125330287": {
-      "id": "BTCUSDT:breakout:1798125330287",
-      "symbol": "BTCUSDT",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 49870.0,
-      "sl": 48999.38015475969,
-      "tp1": 51785.36365952869,
-      "tp2": 53961.91327262946,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000016,
-      "rr_tp1": 2.2000000000000033,
-      "rr_tp2": 4.699999999999999,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798125330.2908561,
-      "last_checked_ts": 1798135200000,
-      "sl_buffer_used": 110.89587619224739,
-      "mae": 41.276030951936264,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12026
     }
   },
   "daily_summary_date": "2026-12-24",
