@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T14:30:33.534508+00:00"
+    "last_run_ts": "2026-12-24T14:45:28.794987+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -895,13 +895,13 @@
       "entry_filled": true,
       "score": 0.8227681221721026,
       "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
+      "tp1_hit": true,
+      "tp1_hit_ts": 1798122600000,
       "asset_class": "index",
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798121700000,
+      "last_checked_ts": 1798122600000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -950,7 +950,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798100128.1185174,
-      "last_checked_ts": 1798121700000,
+      "last_checked_ts": 1798122600000,
       "sl_buffer_used": 2.5104580390835514,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -999,7 +999,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798101032.2052808,
-      "last_checked_ts": 1798121700000,
+      "last_checked_ts": 1798122600000,
       "sl_buffer_used": 0.08796845931031863,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1048,7 +1048,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798121700000,
+      "last_checked_ts": 1798122600000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1107,6 +1107,55 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12015
+    },
+    "GOLD:breakout:1798123528283": {
+      "id": "GOLD:breakout:1798123528283",
+      "symbol": "GOLD",
+      "engine": "breakout",
+      "direction": "short",
+      "entry": 3634.7,
+      "sl": 3639.5414431201493,
+      "tp1": 3623.4,
+      "tp2": 3622.4317113759703,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.6670074107625557,
+      "rr_tp1": 2.3340148215251113,
+      "rr_tp2": 2.5340148215250924,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.8346620182007884,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "metal",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798123528.2843657,
+      "last_checked_ts": 1798123528284,
+      "sl_buffer_used": 2.400000000000091,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "trending",
+        "macro_bias": "bull"
+      },
+      "regime_label": "trending",
+      "thin_margin_pass": false,
+      "tg_message_id": 12017
     }
   },
   "daily_summary_date": "2026-12-24",
