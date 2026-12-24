@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T18:45:23.333330+00:00"
+    "last_run_ts": "2026-12-24T19:00:37.899214+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -570,17 +570,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "SOLUSDT|trending|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 56,
-        "n_since_last_gate": 34,
+        "n": 57,
+        "n_since_last_gate": 35,
         "by_key": {
           "global": {
-            "n": 34,
-            "n_since_last_gate": 14,
-            "n_since_last_fast_gate": 0,
+            "n": 35,
+            "n_since_last_gate": 15,
+            "n_since_last_fast_gate": 1,
             "fast_gate_ever_fired": true
           }
         }
@@ -628,7 +633,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 24,
+        "n": 25,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -661,14 +666,14 @@
       }
     },
     "totals": {
-      "signals": 59,
+      "signals": 60,
       "wins": 22,
-      "losses": 37,
+      "losses": 38,
       "expired": 12,
-      "sum_r": 41.42269868551607,
+      "sum_r": 40.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 37.0,
-      "sum_hold_minutes": 167256.53108518125
+      "gross_loss_r": 38.0,
+      "sum_hold_minutes": 167886.55550791425
     }
   },
   "tier2": {
@@ -870,6 +875,17 @@
         "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 34/56 of genuine_variance; category 56/37 of all losses)",
         "resolved_ts": 1798137028.2378263,
         "signal_ts": 1798125330.2908561
+      },
+      {
+        "id": "SOLUSDT:breakout:1798101032201",
+        "symbol": "SOLUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798138833.6706448,
+        "signal_ts": 1798101032.2052808
       }
     ]
   },
@@ -911,7 +927,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798131600000,
+      "last_checked_ts": 1798135200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -960,7 +976,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798137000000,
+      "last_checked_ts": 1798137900000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -971,55 +987,6 @@
       "regime_label": "expansion",
       "thin_margin_pass": false,
       "tg_message_id": 11983
-    },
-    "SOLUSDT:breakout:1798101032201": {
-      "id": "SOLUSDT:breakout:1798101032201",
-      "symbol": "SOLUSDT",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 60.153,
-      "sl": 59.9350394258621,
-      "tp1": 62.47,
-      "tp2": 62.51359211482758,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 4.815181447755997,
-      "rr_tp1": 10.630362895511993,
-      "rr_tp2": 10.830362895512007,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798101032.2052808,
-      "last_checked_ts": 1798137000000,
-      "sl_buffer_used": 0.08796845931031863,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12006
     },
     "ZECUSDT:breakout:1798105525153": {
       "id": "ZECUSDT:breakout:1798105525153",
@@ -1058,7 +1025,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798137000000,
+      "last_checked_ts": 1798137900000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1106,7 +1073,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798119030.613185,
-      "last_checked_ts": 1798131600000,
+      "last_checked_ts": 1798135200000,
       "sl_buffer_used": 1.1836454232656897,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1155,9 +1122,9 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798124432.0510454,
-      "last_checked_ts": 1798137000000,
+      "last_checked_ts": 1798137900000,
       "sl_buffer_used": 0.001963756886938961,
-      "mae": 0.0,
+      "mae": 0.0013990607782652376,
       "sfp_purity": 1.0,
       "regime_at_entry": {
         "label": "trending",
