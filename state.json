@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T21:45:23.087859+00:00"
+    "last_run_ts": "2026-12-24T22:00:39.716504+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -377,9 +377,9 @@
         "sum_r": -1.0
       },
       "AAVEUSDT|high_vol|15m|breakout": {
-        "n": 4,
+        "n": 5,
         "wins": 0,
-        "sum_r": -4.0
+        "sum_r": -5.0
       },
       "HYPEUSDT|high_vol|15m|breakout": {
         "n": 5,
@@ -608,10 +608,16 @@
         }
       },
       "structural_invalidation_too_tight": {
-        "n": 1,
-        "n_since_last_gate": 1,
+        "n": 2,
+        "n_since_last_gate": 2,
         "by_key": {
           "ZECUSDT": {
+            "n": 1,
+            "n_since_last_gate": 1,
+            "n_since_last_fast_gate": 1,
+            "fast_gate_ever_fired": false
+          },
+          "AAVEUSDT": {
             "n": 1,
             "n_since_last_gate": 1,
             "n_since_last_fast_gate": 1,
@@ -650,7 +656,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 26,
+        "n": 27,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -683,14 +689,14 @@
       }
     },
     "totals": {
-      "signals": 61,
+      "signals": 62,
       "wins": 22,
-      "losses": 39,
+      "losses": 40,
       "expired": 12,
-      "sum_r": 39.42269868551607,
+      "sum_r": 38.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 39.0,
-      "sum_hold_minutes": 168156.43539791903
+      "gross_loss_r": 40.0,
+      "sum_hold_minutes": 168275.5271390478
     }
   },
   "tier2": {
@@ -914,6 +920,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798140624.8444457,
         "signal_ts": 1798124432.0510454
+      },
+      {
+        "id": "AAVEUSDT:breakout:1798142490284",
+        "symbol": "AAVEUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "structural_invalidation_too_tight",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798149635.7900836,
+        "signal_ts": 1798142490.285616
       }
     ]
   },
@@ -955,7 +972,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798142400000,
+      "last_checked_ts": 1798146000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1004,7 +1021,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798147800000,
+      "last_checked_ts": 1798148700000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1053,7 +1070,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798147800000,
+      "last_checked_ts": 1798148700000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1101,7 +1118,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798119030.613185,
-      "last_checked_ts": 1798142400000,
+      "last_checked_ts": 1798146000000,
       "sl_buffer_used": 1.1836454232656897,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1150,7 +1167,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798137922.8069584,
-      "last_checked_ts": 1798147800000,
+      "last_checked_ts": 1798148700000,
       "sl_buffer_used": 4.453946082567544,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1161,55 +1178,6 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12031
-    },
-    "AAVEUSDT:breakout:1798142490284": {
-      "id": "AAVEUSDT:breakout:1798142490284",
-      "symbol": "AAVEUSDT",
-      "engine": "breakout",
-      "direction": "short",
-      "entry": 92.655,
-      "sl": 93.56536571303928,
-      "tp1": 90.65219543131357,
-      "tp2": 88.37628114871536,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000032,
-      "rr_tp1": 2.2000000000000064,
-      "rr_tp2": 4.700000000000006,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798142490.285616,
-      "last_checked_ts": 1798147800000,
-      "sl_buffer_used": 0.24899999999999523,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 12034
     }
   },
   "daily_summary_date": "2026-12-24",
