@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T19:15:26.696847+00:00"
+    "last_run_ts": "2026-12-24T19:30:28.507286+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -575,6 +575,11 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "XRPUSDT|trending|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
@@ -625,6 +630,18 @@
             "fast_gate_ever_fired": false
           }
         }
+      },
+      "confidence_miscalibration": {
+        "n": 1,
+        "n_since_last_gate": 1,
+        "by_key": {
+          "breakout": {
+            "n": 1,
+            "n_since_last_gate": 1,
+            "n_since_last_fast_gate": 1,
+            "fast_gate_ever_fired": false
+          }
+        }
       }
     },
     "calibration": {
@@ -633,7 +650,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 25,
+        "n": 26,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -666,14 +683,14 @@
       }
     },
     "totals": {
-      "signals": 60,
+      "signals": 61,
       "wins": 22,
-      "losses": 38,
+      "losses": 39,
       "expired": 12,
-      "sum_r": 40.42269868551607,
+      "sum_r": 39.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 38.0,
-      "sum_hold_minutes": 167886.55550791425
+      "gross_loss_r": 39.0,
+      "sum_hold_minutes": 168156.43539791903
     }
   },
   "tier2": {
@@ -886,6 +903,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798138833.6706448,
         "signal_ts": 1798101032.2052808
+      },
+      {
+        "id": "XRPUSDT:breakout:1798124432049",
+        "symbol": "XRPUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "confidence_miscalibration",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798140624.8444457,
+        "signal_ts": 1798124432.0510454
       }
     ]
   },
@@ -976,7 +1004,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798138800000,
+      "last_checked_ts": 1798139700000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1025,7 +1053,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798138800000,
+      "last_checked_ts": 1798139700000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1085,55 +1113,6 @@
       "thin_margin_pass": false,
       "tg_message_id": 12015
     },
-    "XRPUSDT:breakout:1798124432049": {
-      "id": "XRPUSDT:breakout:1798124432049",
-      "symbol": "XRPUSDT",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 0.81128,
-      "sl": 0.7969253038913263,
-      "tp1": 0.8428603314390821,
-      "tp2": 0.8787470717107664,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000008,
-      "rr_tp1": 2.2000000000000015,
-      "rr_tp2": 4.7000000000000055,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.9857693539231783,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798124432.0510454,
-      "last_checked_ts": 1798138800000,
-      "sl_buffer_used": 0.001963756886938961,
-      "mae": 0.0013990607782652376,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12020
-    },
     "ETHUSDT:breakout:1798137922804": {
       "id": "ETHUSDT:breakout:1798137922804",
       "symbol": "ETHUSDT",
@@ -1171,7 +1150,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798137922.8069584,
-      "last_checked_ts": 1798138800000,
+      "last_checked_ts": 1798139700000,
       "sl_buffer_used": 4.453946082567544,
       "mae": 0.0,
       "sfp_purity": 1.0,
