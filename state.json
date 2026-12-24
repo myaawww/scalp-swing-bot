@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T22:15:40.572840+00:00"
+    "last_run_ts": "2026-12-24T22:30:29.154580+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1032,7 +1032,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798149600000,
+      "last_checked_ts": 1798150500000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1081,7 +1081,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798149600000,
+      "last_checked_ts": 1798150500000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1140,6 +1140,55 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12015
+    },
+    "HYPEUSDT:breakout:1798151428558": {
+      "id": "HYPEUSDT:breakout:1798151428558",
+      "symbol": "HYPEUSDT",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 70.674,
+      "sl": 69.64108161263756,
+      "tp1": 72.94642045219739,
+      "tp2": 75.5287164206035,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.6000000000000028,
+      "rr_tp1": 2.2000000000000055,
+      "rr_tp2": 4.700000000000013,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798151428.5595374,
+      "last_checked_ts": 1798151428559,
+      "sl_buffer_used": 0.22099999999998943,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "high_vol",
+        "macro_bias": "bull"
+      },
+      "regime_label": "high_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 12037
     }
   },
   "daily_summary_date": "2026-12-24",
