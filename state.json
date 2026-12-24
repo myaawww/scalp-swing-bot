@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T03:15:27.427113+00:00"
+    "last_run_ts": "2026-12-24T03:30:33.559893+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -800,6 +800,17 @@
         "adaptive_delta": "engine_weights[pullback] += step",
         "resolved_ts": 1798020031.5772347,
         "signal_ts": 1797955294.8420234
+      },
+      {
+        "id": "SILVER:breakout:1798081247307",
+        "symbol": "SILVER",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 10/16 of genuine_variance; category 16/11 of all losses)",
+        "resolved_ts": 1798083030.578943,
+        "signal_ts": 1798081247.30791
       }
     ]
   },
@@ -890,7 +901,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798081200000,
+      "last_checked_ts": 1798082100000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -901,55 +912,6 @@
       "regime_label": "expansion",
       "thin_margin_pass": false,
       "tg_message_id": 11983
-    },
-    "SILVER:breakout:1798081247307": {
-      "id": "SILVER:breakout:1798081247307",
-      "symbol": "SILVER",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 42.339,
-      "sl": 42.17789784657316,
-      "tp1": 42.782,
-      "tp2": 42.81422043068537,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.8749040300729962,
-      "rr_tp1": 2.7498080601459924,
-      "rr_tp2": 2.94980806014601,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8687606919588136,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "metal",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798081247.30791,
-      "last_checked_ts": 1798081247307,
-      "sl_buffer_used": 0.058481722741472,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 11991
     }
   },
   "daily_summary_date": "2026-12-23",
@@ -1359,17 +1321,22 @@
         "n": 1,
         "wins": 1,
         "sum_r": 2.937543393394674
+      },
+      "SILVER|trending|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 15,
-        "n_since_last_gate": 9,
+        "n": 16,
+        "n_since_last_gate": 10,
         "by_key": {
           "global": {
-            "n": 9,
-            "n_since_last_gate": 9,
-            "n_since_last_fast_gate": 4,
+            "n": 10,
+            "n_since_last_gate": 10,
+            "n_since_last_fast_gate": 0,
             "fast_gate_ever_fired": true
           }
         }
@@ -1389,7 +1356,7 @@
     },
     "calibration": {
       "calib|breakout|mid": {
-        "n": 4,
+        "n": 5,
         "wins": 2
       },
       "calib|pullback|mid": {
@@ -1418,14 +1385,14 @@
       }
     },
     "totals": {
-      "signals": 16,
+      "signals": 17,
       "wins": 6,
-      "losses": 10,
+      "losses": 11,
       "expired": 1,
-      "sum_r": 14.307029245607843,
+      "sum_r": 13.307029245607843,
       "gross_profit_r": 24.30702924560784,
-      "gross_loss_r": 10.0,
-      "sum_hold_minutes": 13419.19936571916
+      "gross_loss_r": 11.0,
+      "sum_hold_minutes": 13448.920549603303
     }
   }
 }
