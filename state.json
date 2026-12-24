@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T18:30:31.255998+00:00"
+    "last_run_ts": "2026-12-24T18:45:23.333330+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -960,7 +960,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798136100000,
+      "last_checked_ts": 1798137000000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1009,7 +1009,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798101032.2052808,
-      "last_checked_ts": 1798136100000,
+      "last_checked_ts": 1798137000000,
       "sl_buffer_used": 0.08796845931031863,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1058,7 +1058,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798136100000,
+      "last_checked_ts": 1798137000000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1155,7 +1155,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798124432.0510454,
-      "last_checked_ts": 1798136100000,
+      "last_checked_ts": 1798137000000,
       "sl_buffer_used": 0.001963756886938961,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1166,6 +1166,55 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12020
+    },
+    "ETHUSDT:breakout:1798137922804": {
+      "id": "ETHUSDT:breakout:1798137922804",
+      "symbol": "ETHUSDT",
+      "engine": "breakout",
+      "direction": "short",
+      "entry": 1544.7,
+      "sl": 1556.5674326032095,
+      "tp1": 1518.5916482729394,
+      "tp2": 1488.9230667649158,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.5999999999999961,
+      "rr_tp1": 2.199999999999992,
+      "rr_tp2": 4.700000000000002,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798137922.8069584,
+      "last_checked_ts": 1798137922806,
+      "sl_buffer_used": 4.453946082567544,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "trending",
+        "macro_bias": "bull"
+      },
+      "regime_label": "trending",
+      "thin_margin_pass": false,
+      "tg_message_id": 12031
     }
   },
   "daily_summary_date": "2026-12-24",
