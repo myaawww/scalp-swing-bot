@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T15:00:32.621096+00:00"
+    "last_run_ts": "2026-12-24T15:15:31.690163+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -18,7 +18,7 @@
           "max": 2.0
         },
         "breakout": {
-          "weight": 1.2700000000000002,
+          "weight": 1.3000000000000003,
           "min": 0.35,
           "max": 2.0
         },
@@ -555,11 +555,16 @@
         "n": 1,
         "wins": 1,
         "sum_r": 2.2424981660633874
+      },
+      "ETHUSDT|trending|15m|breakout": {
+        "n": 1,
+        "wins": 1,
+        "sum_r": 2.705870443560718
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 53,
+        "n": 54,
         "n_since_last_gate": 32,
         "by_key": {
           "global": {
@@ -613,8 +618,8 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 21,
-        "wins": 9
+        "n": 22,
+        "wins": 10
       },
       "calib|liquidity_sweep|high": {
         "n": 7,
@@ -646,14 +651,14 @@
       }
     },
     "totals": {
-      "signals": 56,
-      "wins": 21,
+      "signals": 57,
+      "wins": 22,
       "losses": 35,
       "expired": 12,
-      "sum_r": 40.71682824195535,
-      "gross_profit_r": 75.71682824195534,
+      "sum_r": 43.42269868551607,
+      "gross_profit_r": 78.42269868551605,
       "gross_loss_r": 35.0,
-      "sum_hold_minutes": 166506.62299569053
+      "sum_hold_minutes": 166926.5832036535
     }
   },
   "tier2": {
@@ -811,6 +816,28 @@
         "adaptive_delta": "no_change_genuine_variance (fast_gate, key global: 10/16 of genuine_variance; category 16/11 of all losses)",
         "resolved_ts": 1798083030.578943,
         "signal_ts": 1798081247.30791
+      },
+      {
+        "id": "ETHUSDT:breakout:1798100128114",
+        "symbol": "ETHUSDT",
+        "engine": "breakout",
+        "result": "win",
+        "realized_r": 2.705870443560718,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "engine_weights[breakout] += step",
+        "resolved_ts": 1798125325.7309952,
+        "signal_ts": 1798100128.1185174
+      },
+      {
+        "id": "GOLD:breakout:1798123528283",
+        "symbol": "GOLD",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798125327.3821254,
+        "signal_ts": 1798123528.2843657
       }
     ]
   },
@@ -901,7 +928,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798123500000,
+      "last_checked_ts": 1798124400000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -912,55 +939,6 @@
       "regime_label": "expansion",
       "thin_margin_pass": false,
       "tg_message_id": 11983
-    },
-    "ETHUSDT:breakout:1798100128114": {
-      "id": "ETHUSDT:breakout:1798100128114",
-      "symbol": "ETHUSDT",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 1561.2,
-      "sl": 1551.8619274511457,
-      "tp1": 1584.6,
-      "tp2": 1586.4676145097708,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.7529352217803589,
-      "rr_tp1": 2.5058704435607178,
-      "rr_tp2": 2.705870443560718,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798100128.1185174,
-      "last_checked_ts": 1798123500000,
-      "sl_buffer_used": 2.5104580390835514,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12004
     },
     "SOLUSDT:breakout:1798101032201": {
       "id": "SOLUSDT:breakout:1798101032201",
@@ -999,7 +977,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798101032.2052808,
-      "last_checked_ts": 1798123500000,
+      "last_checked_ts": 1798124400000,
       "sl_buffer_used": 0.08796845931031863,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1048,7 +1026,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798123500000,
+      "last_checked_ts": 1798124400000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1108,55 +1086,6 @@
       "thin_margin_pass": false,
       "tg_message_id": 12015
     },
-    "GOLD:breakout:1798123528283": {
-      "id": "GOLD:breakout:1798123528283",
-      "symbol": "GOLD",
-      "engine": "breakout",
-      "direction": "short",
-      "entry": 3634.7,
-      "sl": 3639.5414431201493,
-      "tp1": 3623.4,
-      "tp2": 3622.4317113759703,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6670074107625557,
-      "rr_tp1": 2.3340148215251113,
-      "rr_tp2": 2.5340148215250924,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8346620182007884,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "metal",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798123528.2843657,
-      "last_checked_ts": 1798123528284,
-      "sl_buffer_used": 2.400000000000091,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12017
-    },
     "XRPUSDT:breakout:1798124432049": {
       "id": "XRPUSDT:breakout:1798124432049",
       "symbol": "XRPUSDT",
@@ -1205,6 +1134,104 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12020
+    },
+    "BTCUSDT:breakout:1798125330287": {
+      "id": "BTCUSDT:breakout:1798125330287",
+      "symbol": "BTCUSDT",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 49870.0,
+      "sl": 48999.38015475969,
+      "tp1": 51785.36365952869,
+      "tp2": 53961.91327262946,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.6000000000000016,
+      "rr_tp1": 2.2000000000000033,
+      "rr_tp2": 4.699999999999999,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798125330.2908561,
+      "last_checked_ts": 1798125330290,
+      "sl_buffer_used": 110.89587619224739,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "trending",
+        "macro_bias": "bull"
+      },
+      "regime_label": "trending",
+      "thin_margin_pass": false,
+      "tg_message_id": 12026
+    },
+    "AAVEUSDT:breakout:1798125330288": {
+      "id": "AAVEUSDT:breakout:1798125330288",
+      "symbol": "AAVEUSDT",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 96.589,
+      "sl": 94.96454406412496,
+      "tp1": 100.16280305892508,
+      "tp2": 104.22394289861266,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.6000000000000016,
+      "rr_tp1": 2.2000000000000033,
+      "rr_tp2": 4.700000000000004,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798125331.0036411,
+      "last_checked_ts": 1798125331003,
+      "sl_buffer_used": 0.1947647487000305,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "trending",
+        "macro_bias": "bull"
+      },
+      "regime_label": "trending",
+      "thin_margin_pass": false,
+      "tg_message_id": 12027
     }
   },
   "daily_summary_date": "2026-12-24",
@@ -1619,17 +1646,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "GOLD|trending|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 16,
-        "n_since_last_gate": 10,
+        "n": 17,
+        "n_since_last_gate": 11,
         "by_key": {
           "global": {
-            "n": 10,
-            "n_since_last_gate": 10,
-            "n_since_last_fast_gate": 0,
+            "n": 11,
+            "n_since_last_gate": 11,
+            "n_since_last_fast_gate": 1,
             "fast_gate_ever_fired": true
           }
         }
@@ -1649,7 +1681,7 @@
     },
     "calibration": {
       "calib|breakout|mid": {
-        "n": 5,
+        "n": 6,
         "wins": 2
       },
       "calib|pullback|mid": {
@@ -1678,14 +1710,14 @@
       }
     },
     "totals": {
-      "signals": 17,
+      "signals": 18,
       "wins": 6,
-      "losses": 11,
+      "losses": 12,
       "expired": 1,
-      "sum_r": 13.307029245607843,
+      "sum_r": 12.307029245607843,
       "gross_profit_r": 24.30702924560784,
-      "gross_loss_r": 11.0,
-      "sum_hold_minutes": 13448.920549603303
+      "gross_loss_r": 12.0,
+      "sum_hold_minutes": 13478.905512265364
     }
   }
 }
