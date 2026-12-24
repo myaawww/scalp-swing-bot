@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-24T08:15:28.897853+00:00"
+    "last_run_ts": "2026-12-24T08:30:32.970263+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -901,7 +901,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798099200000,
+      "last_checked_ts": 1798100100000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -961,6 +961,55 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12004
+    },
+    "SOLUSDT:breakout:1798101032201": {
+      "id": "SOLUSDT:breakout:1798101032201",
+      "symbol": "SOLUSDT",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 60.153,
+      "sl": 59.9350394258621,
+      "tp1": 62.47,
+      "tp2": 62.51359211482758,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 4.815181447755997,
+      "rr_tp1": 10.630362895511993,
+      "rr_tp2": 10.830362895512007,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798101032.2052808,
+      "last_checked_ts": 1798101032205,
+      "sl_buffer_used": 0.08796845931031863,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "trending",
+        "macro_bias": "bull"
+      },
+      "regime_label": "trending",
+      "thin_margin_pass": false,
+      "tg_message_id": 12006
     }
   },
   "daily_summary_date": "2026-12-24",
