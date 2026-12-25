@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-25T13:00:36.815718+00:00"
+    "last_run_ts": "2026-12-25T13:15:27.253078+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -585,6 +585,11 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "ETHUSDT|high_vol|15m|breakout": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
@@ -643,13 +648,13 @@
         }
       },
       "confidence_miscalibration": {
-        "n": 5,
-        "n_since_last_gate": 5,
+        "n": 6,
+        "n_since_last_gate": 6,
         "by_key": {
           "breakout": {
-            "n": 5,
-            "n_since_last_gate": 5,
-            "n_since_last_fast_gate": 5,
+            "n": 6,
+            "n_since_last_gate": 6,
+            "n_since_last_fast_gate": 6,
             "fast_gate_ever_fired": false
           }
         }
@@ -661,7 +666,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 31,
+        "n": 32,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -694,14 +699,14 @@
       }
     },
     "totals": {
-      "signals": 67,
+      "signals": 68,
       "wins": 22,
-      "losses": 45,
+      "losses": 46,
       "expired": 12,
-      "sum_r": 33.42269868551607,
+      "sum_r": 32.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 45.0,
-      "sum_hold_minutes": 170660.87968749605
+      "gross_loss_r": 46.0,
+      "sum_hold_minutes": 170825.74812280736
     }
   },
   "tier2": {
@@ -1002,6 +1007,17 @@
         "adaptive_delta": "engine_weights[breakout] += step",
         "resolved_ts": 1798200921.5988448,
         "signal_ts": 1798187427.178452
+      },
+      {
+        "id": "ETHUSDT:breakout:1798194630644",
+        "symbol": "ETHUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "confidence_miscalibration",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798204522.7537746,
+        "signal_ts": 1798194630.647656
       }
     ]
   },
@@ -1092,7 +1108,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798202700000,
+      "last_checked_ts": 1798203600000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1141,7 +1157,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798202700000,
+      "last_checked_ts": 1798203600000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1201,55 +1217,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 12050
-    },
-    "ETHUSDT:breakout:1798194630644": {
-      "id": "ETHUSDT:breakout:1798194630644",
-      "symbol": "ETHUSDT",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 1608.7,
-      "sl": 1598.0928282262998,
-      "tp1": 1632.0357779021406,
-      "tp2": 1658.553707336391,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000043,
-      "rr_tp1": 2.2000000000000086,
-      "rr_tp2": 4.6999999999999975,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798194630.647656,
-      "last_checked_ts": 1798202700000,
-      "sl_buffer_used": 2.805737418959947,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 12051
     },
     "XRPUSDT:momentum:1798200098153": {
       "id": "XRPUSDT:momentum:1798200098153",
