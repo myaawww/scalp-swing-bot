@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-25T09:45:24.219294+00:00"
+    "last_run_ts": "2026-12-25T10:00:53.363654+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -407,9 +407,9 @@
         "sum_r": 4.699999999999998
       },
       "LINKUSDT|high_vol|15m|breakout": {
-        "n": 1,
+        "n": 2,
         "wins": 1,
-        "sum_r": 4.6999999999999975
+        "sum_r": 3.6999999999999975
       },
       "AVAXUSDT|high_vol|15m|breakout": {
         "n": 1,
@@ -638,13 +638,13 @@
         }
       },
       "confidence_miscalibration": {
-        "n": 3,
-        "n_since_last_gate": 3,
+        "n": 4,
+        "n_since_last_gate": 4,
         "by_key": {
           "breakout": {
-            "n": 3,
-            "n_since_last_gate": 3,
-            "n_since_last_fast_gate": 3,
+            "n": 4,
+            "n_since_last_gate": 4,
+            "n_since_last_fast_gate": 4,
             "fast_gate_ever_fired": false
           }
         }
@@ -656,7 +656,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 29,
+        "n": 30,
         "wins": 10
       },
       "calib|liquidity_sweep|high": {
@@ -689,14 +689,14 @@
       }
     },
     "totals": {
-      "signals": 64,
+      "signals": 65,
       "wins": 22,
-      "losses": 42,
+      "losses": 43,
       "expired": 12,
-      "sum_r": 36.42269868551607,
+      "sum_r": 35.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 42.0,
-      "sum_hold_minutes": 168545.70662945908
+      "gross_loss_r": 43.0,
+      "sum_hold_minutes": 168605.82921970688
     }
   },
   "tier2": {
@@ -953,6 +953,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798181120.353595,
         "signal_ts": 1798177524.4820614
+      },
+      {
+        "id": "LINKUSDT:breakout:1798189240120",
+        "symbol": "LINKUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "confidence_miscalibration",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798192847.4786205,
+        "signal_ts": 1798189240.1232057
       }
     ]
   },
@@ -994,7 +1005,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798185600000,
+      "last_checked_ts": 1798189200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1043,7 +1054,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798191000000,
+      "last_checked_ts": 1798191900000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1092,7 +1103,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798191000000,
+      "last_checked_ts": 1798191900000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1140,7 +1151,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798119030.613185,
-      "last_checked_ts": 1798185600000,
+      "last_checked_ts": 1798189200000,
       "sl_buffer_used": 1.1836454232656897,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1189,7 +1200,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798151428.5595374,
-      "last_checked_ts": 1798191000000,
+      "last_checked_ts": 1798191900000,
       "sl_buffer_used": 0.22099999999998943,
       "mae": 0.059081612637555736,
       "sfp_purity": 1.0,
@@ -1238,7 +1249,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798187427.178452,
-      "last_checked_ts": 1798191000000,
+      "last_checked_ts": 1798191900000,
       "sl_buffer_used": 0.14061412481921373,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1250,46 +1261,46 @@
       "thin_margin_pass": false,
       "tg_message_id": 12047
     },
-    "LINKUSDT:breakout:1798189240120": {
-      "id": "LINKUSDT:breakout:1798189240120",
-      "symbol": "LINKUSDT",
-      "engine": "breakout",
+    "BTCUSDT:momentum:1798192851160": {
+      "id": "BTCUSDT:momentum:1798192851160",
+      "symbol": "BTCUSDT",
+      "engine": "momentum",
       "direction": "long",
-      "entry": 7.9951,
-      "sl": 7.967160147826051,
-      "tp1": 8.0568,
-      "tp2": 8.062387970434791,
+      "entry": 50352.0,
+      "sl": 48996.709440171784,
+      "tp1": 53333.63923162207,
+      "tp2": 56721.86563119262,
       "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
+      "timeframe": "1h",
+      "confidence_raw": 0.5,
       "regime_fit": [
-        "expansion",
         "trending",
+        "expansion",
         "high_vol"
       ],
       "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
+        "rsi_momentum": 0.49503092436094165,
+        "adx_strength": 0.9704459709712787
       },
       "mtf_alignment": 0.5,
       "liquidity_ok": 1.0,
-      "ev_estimate": 0.6041575956785041,
-      "rr_tp1": 2.2083151913570083,
-      "rr_tp2": 2.4083151913570338,
+      "ev_estimate": 0.5999999999999994,
+      "rr_tp1": 2.199999999999999,
+      "rr_tp2": 4.700000000000002,
       "pending_bars_elapsed": 0,
       "pending_expiry_bars": 8,
       "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
+      "score": 0.7864709156331823,
+      "tier": "A",
       "tp1_hit": false,
       "tp1_hit_ts": null,
       "asset_class": "crypto",
       "result": null,
       "realized_r": 0.0,
-      "signal_ts": 1798189240.1232057,
-      "last_checked_ts": 1798191000000,
-      "sl_buffer_used": 0.01195188173915972,
-      "mae": 0.006012029565210852,
+      "signal_ts": 1798192851.1637654,
+      "last_checked_ts": 1798192851163,
+      "sl_buffer_used": 183.29055982821626,
+      "mae": 0.0,
       "sfp_purity": 1.0,
       "regime_at_entry": {
         "label": "high_vol",
@@ -1297,7 +1308,7 @@
       },
       "regime_label": "high_vol",
       "thin_margin_pass": false,
-      "tg_message_id": 12048
+      "tg_message_id": 12050
     }
   },
   "daily_summary_date": "2026-12-25",
