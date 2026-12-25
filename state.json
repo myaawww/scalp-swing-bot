@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-25T10:45:36.915566+00:00"
+    "last_run_ts": "2026-12-25T11:00:41.453041+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -580,17 +580,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "BNBUSDT|trending|1h|pullback": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 57,
-        "n_since_last_gate": 35,
+        "n": 58,
+        "n_since_last_gate": 36,
         "by_key": {
           "global": {
-            "n": 35,
-            "n_since_last_gate": 15,
-            "n_since_last_fast_gate": 1,
+            "n": 36,
+            "n_since_last_gate": 16,
+            "n_since_last_fast_gate": 2,
             "fast_gate_ever_fired": true
           }
         }
@@ -668,7 +673,7 @@
         "wins": 4
       },
       "calib|pullback|mid": {
-        "n": 1,
+        "n": 2,
         "wins": 1
       },
       "calib|volatility_expansion|mid": {
@@ -689,14 +694,14 @@
       }
     },
     "totals": {
-      "signals": 65,
+      "signals": 66,
       "wins": 22,
-      "losses": 43,
+      "losses": 44,
       "expired": 12,
-      "sum_r": 35.42269868551607,
+      "sum_r": 34.42269868551607,
       "gross_profit_r": 78.42269868551605,
-      "gross_loss_r": 43.0,
-      "sum_hold_minutes": 168605.82921970688
+      "gross_loss_r": 44.0,
+      "sum_hold_minutes": 169895.93241742853
     }
   },
   "tier2": {
@@ -964,6 +969,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798192847.4786205,
         "signal_ts": 1798189240.1232057
+      },
+      {
+        "id": "BNBUSDT:pullback:1798119030611",
+        "symbol": "BNBUSDT",
+        "engine": "pullback",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798196436.8050482,
+        "signal_ts": 1798119030.613185
       }
     ]
   },
@@ -1005,7 +1021,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798189200000,
+      "last_checked_ts": 1798192800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1054,7 +1070,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798194600000,
+      "last_checked_ts": 1798195500000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1103,7 +1119,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798194600000,
+      "last_checked_ts": 1798195500000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1114,54 +1130,6 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12012
-    },
-    "BNBUSDT:pullback:1798119030611": {
-      "id": "BNBUSDT:pullback:1798119030611",
-      "symbol": "BNBUSDT",
-      "engine": "pullback",
-      "direction": "short",
-      "entry": 467.33000000000004,
-      "sl": 473.2436454232657,
-      "tp1": 453.66,
-      "tp2": 452.4772709153469,
-      "entry_kind": "pending",
-      "timeframe": "1h",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "trending",
-        "bull",
-        "bear"
-      ],
-      "confluences": {
-        "ob_retest": 0.5963029979738417
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6558014576101407,
-      "rr_tp1": 2.3116029152202815,
-      "rr_tp2": 2.5116029152202834,
-      "pending_bars_elapsed": 1,
-      "pending_expiry_bars": 10,
-      "entry_filled": true,
-      "score": 0.7233156181254398,
-      "tier": "A",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798119030.613185,
-      "last_checked_ts": 1798189200000,
-      "sl_buffer_used": 1.1836454232656897,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "trending",
-        "macro_bias": "bull"
-      },
-      "regime_label": "trending",
-      "thin_margin_pass": false,
-      "tg_message_id": 12015
     },
     "HYPEUSDT:breakout:1798151428558": {
       "id": "HYPEUSDT:breakout:1798151428558",
@@ -1200,7 +1168,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798151428.5595374,
-      "last_checked_ts": 1798194600000,
+      "last_checked_ts": 1798195500000,
       "sl_buffer_used": 0.22099999999998943,
       "mae": 0.12708161263755358,
       "sfp_purity": 1.0,
@@ -1249,7 +1217,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798187427.178452,
-      "last_checked_ts": 1798194600000,
+      "last_checked_ts": 1798195500000,
       "sl_buffer_used": 0.14061412481921373,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1347,7 +1315,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798194630.647656,
-      "last_checked_ts": 1798194630647,
+      "last_checked_ts": 1798195500000,
       "sl_buffer_used": 2.805737418959947,
       "mae": 0.0,
       "sfp_purity": 1.0,
