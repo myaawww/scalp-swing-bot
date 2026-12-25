@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-25T16:45:24.783860+00:00"
+    "last_run_ts": "2026-12-25T17:00:35.081928+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1018,6 +1018,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798204522.7537746,
         "signal_ts": 1798194630.647656
+      },
+      {
+        "id": "COPPER:breakout:1798216226355",
+        "symbol": "COPPER",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798218031.5288868,
+        "signal_ts": 1798216226.355981
       }
     ]
   },
@@ -1059,7 +1070,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798210800000,
+      "last_checked_ts": 1798214400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1108,7 +1119,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798216200000,
+      "last_checked_ts": 1798217100000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1157,7 +1168,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798216200000,
+      "last_checked_ts": 1798217100000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1206,7 +1217,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798192851.1637654,
-      "last_checked_ts": 1798210800000,
+      "last_checked_ts": 1798214400000,
       "sl_buffer_used": 183.29055982821626,
       "mae": 54.0,
       "sfp_purity": 1.0,
@@ -1255,7 +1266,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798200098.1567135,
-      "last_checked_ts": 1798210800000,
+      "last_checked_ts": 1798214400000,
       "sl_buffer_used": 0.0030535002218130044,
       "mae": 0.003009999999999957,
       "sfp_purity": 1.0,
@@ -1304,7 +1315,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798215325.213393,
-      "last_checked_ts": 1798216200000,
+      "last_checked_ts": 1798217100000,
       "sl_buffer_used": 0.15639153302898434,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1315,55 +1326,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 12058
-    },
-    "COPPER:breakout:1798216226355": {
-      "id": "COPPER:breakout:1798216226355",
-      "symbol": "COPPER",
-      "engine": "breakout",
-      "direction": "long",
-      "entry": 5.5468,
-      "sl": 5.539135114785848,
-      "tp1": 5.563662747471135,
-      "tp2": 5.582824960506514,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000232,
-      "rr_tp1": 2.2000000000000464,
-      "rr_tp2": 4.699999999999989,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8460540124222596,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "commodity",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798216226.355981,
-      "last_checked_ts": 1798216226355,
-      "sl_buffer_used": 0.0015000000000000568,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bull"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 12059
     }
   },
   "daily_summary_date": "2026-12-25",
@@ -1700,9 +1662,9 @@
     },
     "segment_stats": {
       "COPPER|high_vol|15m|breakout": {
-        "n": 2,
+        "n": 3,
         "wins": 1,
-        "sum_r": 3.7000000000000064
+        "sum_r": 2.7000000000000064
       },
       "SILVER|high_vol|15m|breakout": {
         "n": 1,
@@ -1792,13 +1754,13 @@
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 18,
-        "n_since_last_gate": 11,
+        "n": 19,
+        "n_since_last_gate": 12,
         "by_key": {
           "global": {
-            "n": 11,
-            "n_since_last_gate": 11,
-            "n_since_last_fast_gate": 1,
+            "n": 12,
+            "n_since_last_gate": 12,
+            "n_since_last_fast_gate": 2,
             "fast_gate_ever_fired": true
           }
         }
@@ -1818,7 +1780,7 @@
     },
     "calibration": {
       "calib|breakout|mid": {
-        "n": 7,
+        "n": 8,
         "wins": 3
       },
       "calib|pullback|mid": {
@@ -1847,14 +1809,14 @@
       }
     },
     "totals": {
-      "signals": 19,
+      "signals": 20,
       "wins": 7,
-      "losses": 12,
+      "losses": 13,
       "expired": 1,
-      "sum_r": 15.434370070092259,
+      "sum_r": 14.434370070092259,
       "gross_profit_r": 27.434370070092253,
-      "gross_loss_r": 12.0,
-      "sum_hold_minutes": 13703.812518811226
+      "gross_loss_r": 13.0,
+      "sum_hold_minutes": 13733.898733905951
     }
   }
 }
