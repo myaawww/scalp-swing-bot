@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-26T05:00:35.794181+00:00"
+    "last_run_ts": "2026-12-26T05:15:26.291849+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -718,17 +718,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "LINKUSDT:range_trading:1796958042247",
-        "symbol": "LINKUSDT",
-        "engine": "range_trading",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1796965252.4181263,
-        "signal_ts": 1796958042.2491062
-      },
-      {
         "id": "NEARUSDT:range_trading:1796947301313",
         "symbol": "NEARUSDT",
         "engine": "range_trading",
@@ -1191,7 +1180,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798260300000,
+      "last_checked_ts": 1798261200000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1240,7 +1229,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798260300000,
+      "last_checked_ts": 1798261200000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1289,7 +1278,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798257690.1166496,
-      "last_checked_ts": 1798260300000,
+      "last_checked_ts": 1798261200000,
       "sl_buffer_used": 2.9336437435559652,
       "mae": 0.0,
       "sfp_purity": 1.0,
