@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-26T08:01:31.890782+00:00"
+    "last_run_ts": "2026-12-26T08:15:25.839817+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -587,9 +587,9 @@
         "sum_r": -1.0
       },
       "ETHUSDT|high_vol|15m|breakout": {
-        "n": 1,
+        "n": 2,
         "wins": 0,
-        "sum_r": -1.0
+        "sum_r": -2.0
       }
     },
     "category_stats": {
@@ -654,13 +654,13 @@
         }
       },
       "confidence_miscalibration": {
-        "n": 7,
-        "n_since_last_gate": 7,
+        "n": 8,
+        "n_since_last_gate": 8,
         "by_key": {
           "breakout": {
-            "n": 7,
-            "n_since_last_gate": 7,
-            "n_since_last_fast_gate": 7,
+            "n": 8,
+            "n_since_last_gate": 8,
+            "n_since_last_fast_gate": 8,
             "fast_gate_ever_fired": false
           }
         }
@@ -672,7 +672,7 @@
         "wins": 5
       },
       "calib|breakout|mid": {
-        "n": 35,
+        "n": 36,
         "wins": 11
       },
       "calib|liquidity_sweep|high": {
@@ -705,14 +705,14 @@
       }
     },
     "totals": {
-      "signals": 73,
+      "signals": 74,
       "wins": 23,
-      "losses": 50,
+      "losses": 51,
       "expired": 12,
-      "sum_r": 30.62269868551606,
+      "sum_r": 29.62269868551606,
       "gross_profit_r": 80.62269868551604,
-      "gross_loss_r": 50.0,
-      "sum_hold_minutes": 173404.27498253586
+      "gross_loss_r": 51.0,
+      "sum_hold_minutes": 173658.14611547394
     }
   },
   "tier2": {
@@ -1079,6 +1079,17 @@
         "adaptive_delta": "no_change_insufficient_category_samples",
         "resolved_ts": 1798261231.3356164,
         "signal_ts": 1798259432.0594223
+      },
+      {
+        "id": "ETHUSDT:breakout:1798257690114",
+        "symbol": "ETHUSDT",
+        "engine": "breakout",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "confidence_miscalibration",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798272922.384626,
+        "signal_ts": 1798257690.1166496
       }
     ]
   },
@@ -1169,7 +1180,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798271100000,
+      "last_checked_ts": 1798272000000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1218,7 +1229,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798271100000,
+      "last_checked_ts": 1798272000000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1229,55 +1240,6 @@
       "regime_label": "trending",
       "thin_margin_pass": false,
       "tg_message_id": 12012
-    },
-    "ETHUSDT:breakout:1798257690114": {
-      "id": "ETHUSDT:breakout:1798257690114",
-      "symbol": "ETHUSDT",
-      "engine": "breakout",
-      "direction": "short",
-      "entry": 1562.2,
-      "sl": 1569.4670546794448,
-      "tp1": 1546.2124797052215,
-      "tp2": 1528.0448430066097,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.55,
-      "regime_fit": [
-        "expansion",
-        "trending",
-        "high_vol"
-      ],
-      "confluences": {
-        "range_break": 1.0,
-        "volume_confirm": 1.0
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.6000000000000032,
-      "rr_tp1": 2.2000000000000064,
-      "rr_tp2": 4.700000000000006,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 1.0,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798257690.1166496,
-      "last_checked_ts": 1798271100000,
-      "sl_buffer_used": 2.9336437435559652,
-      "mae": 1.4665890641110764,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "high_vol",
-        "macro_bias": "bear"
-      },
-      "regime_label": "high_vol",
-      "thin_margin_pass": false,
-      "tg_message_id": 12074
     }
   },
   "daily_summary_date": "2026-12-26",
