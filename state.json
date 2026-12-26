@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-26T00:30:26.766550+00:00"
+    "last_run_ts": "2026-12-26T00:45:45.635719+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1130,7 +1130,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798244100000,
+      "last_checked_ts": 1798245000000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1179,7 +1179,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798244100000,
+      "last_checked_ts": 1798245000000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1326,7 +1326,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798235121.0530007,
-      "last_checked_ts": 1798244100000,
+      "last_checked_ts": 1798245000000,
       "sl_buffer_used": 0.1634645076521998,
       "mae": 0.019133873086957465,
       "sfp_purity": 1.0,
@@ -1337,6 +1337,55 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 12062
+    },
+    "TAOUSDT:breakout:1798245944705": {
+      "id": "TAOUSDT:breakout:1798245944705",
+      "symbol": "TAOUSDT",
+      "engine": "breakout",
+      "direction": "long",
+      "entry": 175.15,
+      "sl": 173.77529935425494,
+      "tp1": 178.17434142063914,
+      "tp2": 181.6110930350018,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.55,
+      "regime_fit": [
+        "expansion",
+        "trending",
+        "high_vol"
+      ],
+      "confluences": {
+        "range_break": 1.0,
+        "volume_confirm": 1.0
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.5999999999999959,
+      "rr_tp1": 2.1999999999999917,
+      "rr_tp2": 4.699999999999991,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 1.0,
+      "tier": "A",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798245944.7062113,
+      "last_checked_ts": 1798245944706,
+      "sl_buffer_used": 0.39576051659605826,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "high_vol",
+        "macro_bias": "bull"
+      },
+      "regime_label": "high_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 12068
     }
   },
   "daily_summary_date": "2026-12-25",
