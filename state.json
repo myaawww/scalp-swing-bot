@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-26T07:45:23.603401+00:00"
+    "last_run_ts": "2026-12-26T08:01:31.890782+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -718,17 +718,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "NEARUSDT:range_trading:1796947301313",
-        "symbol": "NEARUSDT",
-        "engine": "range_trading",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1796976046.5342846,
-        "signal_ts": 1796947301.3166616
-      },
-      {
         "id": "NEARUSDT:liquidity_sweep:1797104724320",
         "symbol": "NEARUSDT",
         "engine": "liquidity_sweep",
@@ -1131,7 +1120,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798264800000,
+      "last_checked_ts": 1798268400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1180,7 +1169,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798270200000,
+      "last_checked_ts": 1798271100000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1229,7 +1218,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798270200000,
+      "last_checked_ts": 1798271100000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1278,9 +1267,9 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798257690.1166496,
-      "last_checked_ts": 1798270200000,
+      "last_checked_ts": 1798271100000,
       "sl_buffer_used": 2.9336437435559652,
-      "mae": 0.0,
+      "mae": 1.4665890641110764,
       "sfp_purity": 1.0,
       "regime_at_entry": {
         "label": "high_vol",
@@ -1291,7 +1280,7 @@
       "tg_message_id": 12074
     }
   },
-  "daily_summary_date": "2026-12-25",
+  "daily_summary_date": "2026-12-26",
   "tier1_tradfi": {
     "adaptive_params": {
       "engine_weights": {
