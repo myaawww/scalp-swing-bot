@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-27T11:45:27.301340+00:00"
+    "last_run_ts": "2026-12-27T12:01:30.190705+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1131,7 +1131,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798365600000,
+      "last_checked_ts": 1798369200000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1180,7 +1180,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798371000000,
+      "last_checked_ts": 1798371900000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1229,7 +1229,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798371000000,
+      "last_checked_ts": 1798371900000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1277,9 +1277,9 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798362033.2378783,
-      "last_checked_ts": 1798365600000,
+      "last_checked_ts": 1798369200000,
       "sl_buffer_used": 4.400000000000091,
-      "mae": 0.0,
+      "mae": 0.5256249979815948,
       "sfp_purity": 1.0,
       "regime_at_entry": {
         "label": "low_vol",
@@ -1288,6 +1288,54 @@
       "regime_label": "low_vol",
       "thin_margin_pass": false,
       "tg_message_id": 12092
+    },
+    "BNBUSDT:range_trading:1798372889581": {
+      "id": "BNBUSDT:range_trading:1798372889581",
+      "symbol": "BNBUSDT",
+      "engine": "range_trading",
+      "direction": "short",
+      "entry": 470.92,
+      "sl": 473.0826291688828,
+      "tp1": 462.439,
+      "tp2": 462.0064741662235,
+      "entry_kind": "market",
+      "timeframe": "1h",
+      "confidence_raw": 0.45,
+      "regime_fit": [
+        "ranging",
+        "consolidation",
+        "low_vol"
+      ],
+      "confluences": {
+        "range_edge_proximity": 0.49465500485910274
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 1.4608077339447927,
+      "rr_tp1": 3.9216154678895854,
+      "rr_tp2": 4.121615467889575,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.799663551518061,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798372889.5824006,
+      "last_checked_ts": 1798372889582,
+      "sl_buffer_used": 1.079999999999984,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "low_vol",
+        "macro_bias": "bull"
+      },
+      "regime_label": "low_vol",
+      "thin_margin_pass": false,
+      "tg_message_id": 12094
     }
   },
   "daily_summary_date": "2026-12-27",
