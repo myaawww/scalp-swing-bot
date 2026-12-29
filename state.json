@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-29T11:00:37.806658+00:00"
+    "last_run_ts": "2026-12-29T11:15:22.494637+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -728,17 +728,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "GOLD:pullback:1797225323936",
-        "symbol": "GOLD",
-        "engine": "pullback",
-        "result": "win",
-        "realized_r": 3.99651291256139,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_win_not_causally_attributable",
-        "resolved_ts": 1797246039.1620083,
-        "signal_ts": 1797225323.9373267
-      },
-      {
         "id": "ZECUSDT:momentum:1796324454188",
         "symbol": "ZECUSDT",
         "engine": "momentum",
@@ -1201,7 +1190,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798541100000,
+      "last_checked_ts": 1798542000000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1250,7 +1239,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798105525.1566443,
-      "last_checked_ts": 1798541100000,
+      "last_checked_ts": 1798542000000,
       "sl_buffer_used": 2.5599999999999454,
       "mae": 0.0,
       "sfp_purity": 1.0,
