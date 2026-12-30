@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-30T10:00:40.875636+00:00"
+    "last_run_ts": "2026-12-30T10:15:27.554380+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1211,7 +1211,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798623900000,
+      "last_checked_ts": 1798624800000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1222,6 +1222,54 @@
       "regime_label": "expansion",
       "thin_margin_pass": false,
       "tg_message_id": 11983
+    },
+    "NEARUSDT:liquidity_sweep:1798625726824": {
+      "id": "NEARUSDT:liquidity_sweep:1798625726824",
+      "symbol": "NEARUSDT",
+      "engine": "liquidity_sweep",
+      "direction": "short",
+      "entry": 2.3696,
+      "sl": 2.3911670465341595,
+      "tp1": 2.3116,
+      "tp2": 2.307286590693168,
+      "entry_kind": "market",
+      "timeframe": "15m",
+      "confidence_raw": 0.6811764586851198,
+      "regime_fit": [
+        "reversal",
+        "ranging",
+        "high_vol"
+      ],
+      "confluences": {
+        "sweep_purity": 0.5058822934255991
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 0.8446440129884281,
+      "rr_tp1": 2.689288025976856,
+      "rr_tp2": 2.889288025976852,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.7200671675384304,
+      "tier": "A",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798625726.8262663,
+      "last_checked_ts": 1798625726826,
+      "sl_buffer_used": 0.00934294653416013,
+      "mae": 0.0,
+      "sfp_purity": 0.5058822934255991,
+      "regime_at_entry": {
+        "label": "ranging",
+        "macro_bias": "neutral"
+      },
+      "regime_label": "ranging",
+      "thin_margin_pass": false,
+      "tg_message_id": 12165
     }
   },
   "daily_summary_date": "2026-12-30",
