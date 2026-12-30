@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-30T18:45:23.270363+00:00"
+    "last_run_ts": "2026-12-30T19:00:32.684970+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -750,17 +750,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "ETHUSDT:trend_continuation:1797339632792",
-        "symbol": "ETHUSDT",
-        "engine": "trend_continuation",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1797361229.7375956,
-        "signal_ts": 1797339632.7951925
-      },
-      {
         "id": "SP500:pullback:1797390921048",
         "symbol": "SP500",
         "engine": "pullback",
@@ -1185,7 +1174,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798650000000,
+      "last_checked_ts": 1798653600000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
