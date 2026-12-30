@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-30T15:45:24.948881+00:00"
+    "last_run_ts": "2026-12-30T16:01:30.501667+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -750,17 +750,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "NEARUSDT:trend_continuation:1797339632792",
-        "symbol": "NEARUSDT",
-        "engine": "trend_continuation",
-        "result": "win",
-        "realized_r": 2.3113861386138312,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "engine_weights[trend_continuation] += step",
-        "resolved_ts": 1797350434.4467077,
-        "signal_ts": 1797339633.4612436
-      },
-      {
         "id": "ETHUSDT:trend_continuation:1797339632792",
         "symbol": "ETHUSDT",
         "engine": "trend_continuation",
@@ -1196,7 +1185,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798639200000,
+      "last_checked_ts": 1798642800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
