@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-30T07:00:53.035457+00:00"
+    "last_run_ts": "2026-12-30T07:15:28.430978+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -605,16 +605,21 @@
         "n": 1,
         "wins": 1,
         "sum_r": 11.43258468950399
+      },
+      "TAOUSDT|ranging|15m|liquidity_sweep": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 64,
-        "n_since_last_gate": 39,
+        "n": 65,
+        "n_since_last_gate": 40,
         "by_key": {
           "global": {
-            "n": 39,
-            "n_since_last_gate": 19,
+            "n": 40,
+            "n_since_last_gate": 0,
             "n_since_last_fast_gate": 0,
             "fast_gate_ever_fired": true
           }
@@ -691,7 +696,7 @@
         "wins": 12
       },
       "calib|liquidity_sweep|high": {
-        "n": 7,
+        "n": 8,
         "wins": 1
       },
       "calib|momentum|mid": {
@@ -720,14 +725,14 @@
       }
     },
     "totals": {
-      "signals": 77,
+      "signals": 78,
       "wins": 25,
-      "losses": 52,
+      "losses": 53,
       "expired": 12,
-      "sum_r": 44.17689884290962,
+      "sum_r": 43.17689884290962,
       "gross_profit_r": 96.1768988429096,
-      "gross_loss_r": 52.0,
-      "sum_hold_minutes": 182417.06276125912
+      "gross_loss_r": 53.0,
+      "sum_hold_minutes": 182461.96791005137
     }
   },
   "tier2": {
@@ -1105,6 +1110,17 @@
         "adaptive_delta": "engine_weights[breakout] += step",
         "resolved_ts": 1798555522.7546291,
         "signal_ts": 1798105525.1566443
+      },
+      {
+        "id": "TAOUSDT:liquidity_sweep:1798612231116",
+        "symbol": "TAOUSDT",
+        "engine": "liquidity_sweep",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_genuine_variance",
+        "resolved_ts": 1798614925.4268367,
+        "signal_ts": 1798612231.1179092
       }
     ]
   },
@@ -1195,7 +1211,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1798059651.9325619,
-      "last_checked_ts": 1798613100000,
+      "last_checked_ts": 1798614000000,
       "sl_buffer_used": 3.0400425491183762,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1206,54 +1222,6 @@
       "regime_label": "expansion",
       "thin_margin_pass": false,
       "tg_message_id": 11983
-    },
-    "TAOUSDT:liquidity_sweep:1798612231116": {
-      "id": "TAOUSDT:liquidity_sweep:1798612231116",
-      "symbol": "TAOUSDT",
-      "engine": "liquidity_sweep",
-      "direction": "long",
-      "entry": 165.55,
-      "sl": 162.19607408328827,
-      "tp1": 173.72,
-      "tp2": 174.39078518334236,
-      "entry_kind": "market",
-      "timeframe": "15m",
-      "confidence_raw": 0.7711270982984265,
-      "regime_fit": [
-        "reversal",
-        "ranging",
-        "high_vol"
-      ],
-      "confluences": {
-        "sweep_purity": 0.9556354914921328
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 0.7179756206437047,
-      "rr_tp1": 2.4359512412874094,
-      "rr_tp2": 2.6359512412874126,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.7876920380234639,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798612231.1179092,
-      "last_checked_ts": 1798613100000,
-      "sl_buffer_used": 1.461475916711751,
-      "mae": 0.0,
-      "sfp_purity": 0.9556354914921328,
-      "regime_at_entry": {
-        "label": "ranging",
-        "macro_bias": "neutral"
-      },
-      "regime_label": "ranging",
-      "thin_margin_pass": false,
-      "tg_message_id": 12155
     }
   },
   "daily_summary_date": "2026-12-29",
