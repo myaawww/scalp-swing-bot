@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2026-12-31T18:45:19.511174+00:00"
+    "last_run_ts": "2026-12-31T19:00:32.228409+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -750,17 +750,6 @@
   "tier2": {
     "trades": [
       {
-        "id": "SP500:pullback:1797390921048",
-        "symbol": "SP500",
-        "engine": "pullback",
-        "result": "loss",
-        "realized_r": -1.0,
-        "forensic_category": "genuine_variance",
-        "adaptive_delta": "no_change_insufficient_category_samples",
-        "resolved_ts": 1797447629.1375725,
-        "signal_ts": 1797390921.0497108
-      },
-      {
         "id": "COPPER:order_block:1797336090815",
         "symbol": "COPPER",
         "engine": "order_block",
@@ -1174,7 +1163,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798736400000,
+      "last_checked_ts": 1798740000000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
