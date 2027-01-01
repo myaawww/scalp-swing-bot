@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2027-01-01T22:45:21.655409+00:00"
+    "last_run_ts": "2027-01-01T23:00:28.974979+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -1163,7 +1163,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798837200000,
+      "last_checked_ts": 1798840800000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1222,6 +1222,54 @@
       "regime_label": "consolidation",
       "thin_margin_pass": false,
       "tg_message_id": 12278
+    },
+    "LINKUSDT:range_trading:1798844428459": {
+      "id": "LINKUSDT:range_trading:1798844428459",
+      "symbol": "LINKUSDT",
+      "engine": "range_trading",
+      "direction": "long",
+      "entry": 7.2302,
+      "sl": 7.149116202654768,
+      "tp1": 7.59253,
+      "tp2": 7.608746759469047,
+      "entry_kind": "market",
+      "timeframe": "1h",
+      "confidence_raw": 0.45,
+      "regime_fit": [
+        "ranging",
+        "consolidation",
+        "low_vol"
+      ],
+      "confluences": {
+        "range_edge_proximity": 0.4687193419364625
+      },
+      "mtf_alignment": 0.5,
+      "liquidity_ok": 1.0,
+      "ev_estimate": 1.7342934831807426,
+      "rr_tp1": 4.468586966361485,
+      "rr_tp2": 4.668586966361489,
+      "pending_bars_elapsed": 0,
+      "pending_expiry_bars": 8,
+      "entry_filled": true,
+      "score": 0.8062013804991524,
+      "tier": "A+",
+      "tp1_hit": false,
+      "tp1_hit_ts": null,
+      "asset_class": "crypto",
+      "result": null,
+      "realized_r": 0.0,
+      "signal_ts": 1798844428.4603739,
+      "last_checked_ts": 1798844428460,
+      "sl_buffer_used": 0.03337003443289652,
+      "mae": 0.0,
+      "sfp_purity": 1.0,
+      "regime_at_entry": {
+        "label": "consolidation",
+        "macro_bias": "neutral"
+      },
+      "regime_label": "consolidation",
+      "thin_margin_pass": true,
+      "tg_message_id": 12280
     }
   },
   "daily_summary_date": "2027-01-01",
