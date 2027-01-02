@@ -2,7 +2,7 @@
   "meta": {
     "engine": "ORACLE",
     "version": "2.2.2",
-    "last_run_ts": "2027-01-01T23:45:22.479268+00:00"
+    "last_run_ts": "2027-01-02T00:01:26.874956+00:00"
   },
   "tier1": {
     "adaptive_params": {
@@ -610,17 +610,22 @@
         "n": 1,
         "wins": 0,
         "sum_r": -1.0
+      },
+      "DOGEUSDT|consolidation|1h|mean_reversion": {
+        "n": 1,
+        "wins": 0,
+        "sum_r": -1.0
       }
     },
     "category_stats": {
       "genuine_variance": {
-        "n": 65,
-        "n_since_last_gate": 40,
+        "n": 66,
+        "n_since_last_gate": 41,
         "by_key": {
           "global": {
-            "n": 40,
-            "n_since_last_gate": 0,
-            "n_since_last_fast_gate": 0,
+            "n": 41,
+            "n_since_last_gate": 1,
+            "n_since_last_fast_gate": 1,
             "fast_gate_ever_fired": true
           }
         }
@@ -734,17 +739,21 @@
       "calib|range_trading|low": {
         "n": 5,
         "wins": 1
+      },
+      "calib|mean_reversion|low": {
+        "n": 1,
+        "wins": 0
       }
     },
     "totals": {
-      "signals": 79,
+      "signals": 80,
       "wins": 25,
-      "losses": 54,
+      "losses": 55,
       "expired": 12,
-      "sum_r": 42.17689884290962,
+      "sum_r": 41.17689884290962,
       "gross_profit_r": 96.1768988429096,
-      "gross_loss_r": 54.0,
-      "sum_hold_minutes": 182507.1284379284
+      "gross_loss_r": 55.0,
+      "sum_hold_minutes": 182627.08438531958
     }
   },
   "tier2": {
@@ -1122,6 +1131,17 @@
         "adaptive_delta": "engine_weights[breakout] += step",
         "resolved_ts": 1798645521.8421185,
         "signal_ts": 1798059651.9325619
+      },
+      {
+        "id": "DOGEUSDT:mean_reversion:1798840827442",
+        "symbol": "DOGEUSDT",
+        "engine": "mean_reversion",
+        "result": "loss",
+        "realized_r": -1.0,
+        "forensic_category": "genuine_variance",
+        "adaptive_delta": "no_change_insufficient_category_samples",
+        "resolved_ts": 1798848024.8003397,
+        "signal_ts": 1798840827.4434962
       }
     ]
   },
@@ -1163,7 +1183,7 @@
       "result": null,
       "realized_r": 0.0,
       "signal_ts": 1794689125.2778814,
-      "last_checked_ts": 1798840800000,
+      "last_checked_ts": 1798844400000,
       "sl_buffer_used": 0.04681980238771608,
       "mae": 0.0,
       "sfp_purity": 1.0,
@@ -1174,54 +1194,6 @@
       "regime_label": "high_vol",
       "thin_margin_pass": false,
       "tg_message_id": 10056
-    },
-    "DOGEUSDT:mean_reversion:1798840827442": {
-      "id": "DOGEUSDT:mean_reversion:1798840827442",
-      "symbol": "DOGEUSDT",
-      "engine": "mean_reversion",
-      "direction": "long",
-      "entry": 0.044423,
-      "sl": 0.04387362739198287,
-      "tp1": 0.046185300000000006,
-      "tp2": 0.04628472547839658,
-      "entry_kind": "market",
-      "timeframe": "1h",
-      "confidence_raw": 0.45,
-      "regime_fit": [
-        "ranging",
-        "consolidation",
-        "low_vol"
-      ],
-      "confluences": {
-        "z_score_extreme": 0.991271307204607
-      },
-      "mtf_alignment": 0.5,
-      "liquidity_ok": 1.0,
-      "ev_estimate": 1.1039205215934802,
-      "rr_tp1": 3.2078410431869604,
-      "rr_tp2": 3.3888210865047963,
-      "pending_bars_elapsed": 0,
-      "pending_expiry_bars": 8,
-      "entry_filled": true,
-      "score": 0.8492681417232526,
-      "tier": "A+",
-      "tp1_hit": false,
-      "tp1_hit_ts": null,
-      "asset_class": "crypto",
-      "result": null,
-      "realized_r": 0.0,
-      "signal_ts": 1798840827.4434962,
-      "last_checked_ts": 1798840827443,
-      "sl_buffer_used": 0.00018637260801713642,
-      "mae": 0.0,
-      "sfp_purity": 1.0,
-      "regime_at_entry": {
-        "label": "consolidation",
-        "macro_bias": "neutral"
-      },
-      "regime_label": "consolidation",
-      "thin_margin_pass": false,
-      "tg_message_id": 12278
     },
     "LINKUSDT:range_trading:1798844428459": {
       "id": "LINKUSDT:range_trading:1798844428459",
